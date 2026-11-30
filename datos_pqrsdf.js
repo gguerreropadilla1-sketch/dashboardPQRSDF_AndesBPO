@@ -1,6 +1,6 @@
 window.PQRSDF_DATA = {
   "metadata": {
-    "generatedAt": "2026-11-27 07:19:29",
+    "generatedAt": "2026-11-30 06:27:25",
     "sourceFile": "para el dash.xlsx",
     "sourceSheet": "Casos ARANDA",
     "rowsRead": 6618,
