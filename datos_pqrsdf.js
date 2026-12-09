@@ -1,18 +1,18 @@
 window.PQRSDF_DATA = {
   "metadata": {
-    "generatedAt": "2026-12-07 06:21:13",
+    "generatedAt": "2026-12-08 20:41:11",
     "sourceFile": "para el dash.xlsx",
     "sourceSheet": "Casos ARANDA",
-    "rowsRead": 8593,
-    "exactDuplicatesRemoved": 164,
-    "uniqueCases": 8429,
+    "rowsRead": 8951,
+    "exactDuplicatesRemoved": 168,
+    "uniqueCases": 8783,
     "dateFrom": "2026-10-31",
-    "dateTo": "2026-12-07"
+    "dateTo": "2026-12-08"
   },
   "summary": {
-    "totalCases": 8429,
-    "registeredCases": 530,
-    "assignedCases": 1680
+    "totalCases": 8783,
+    "registeredCases": 542,
+    "assignedCases": 1685
   },
   "dailyAll": [
     {
@@ -61,7 +61,7 @@ window.PQRSDF_DATA = {
     },
     {
       "fechaIngreso": "2026-11-11",
-      "casos": 418
+      "casos": 417
     },
     {
       "fechaIngreso": "2026-11-12",
@@ -149,7 +149,7 @@ window.PQRSDF_DATA = {
     },
     {
       "fechaIngreso": "2026-12-03",
-      "casos": 317
+      "casos": 316
     },
     {
       "fechaIngreso": "2026-12-04",
@@ -165,7 +165,11 @@ window.PQRSDF_DATA = {
     },
     {
       "fechaIngreso": "2026-12-07",
-      "casos": 9
+      "casos": 280
+    },
+    {
+      "fechaIngreso": "2026-12-08",
+      "casos": 85
     }
   ],
   "registeredDaily": [
@@ -178,12 +182,8 @@ window.PQRSDF_DATA = {
       "casos": 1
     },
     {
-      "fechaIngreso": "2026-12-03",
-      "casos": 178
-    },
-    {
       "fechaIngreso": "2026-12-04",
-      "casos": 227
+      "casos": 71
     },
     {
       "fechaIngreso": "2026-12-05",
@@ -195,10 +195,2782 @@ window.PQRSDF_DATA = {
     },
     {
       "fechaIngreso": "2026-12-07",
-      "casos": 9
+      "casos": 270
+    },
+    {
+      "fechaIngreso": "2026-12-08",
+      "casos": 85
     }
   ],
   "registeredDetail": [
+    {
+      "caso": "550882",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "550881",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "550880",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "550879",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549884",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "549883",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549882",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549881",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549880",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549879",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549878",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549877",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549876",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "549872",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "549871",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549870",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549868",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549866",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "549865",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549864",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549863",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549862",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549861",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549860",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549859",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549858",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "549857",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549856",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "549855",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549854",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549853",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549852",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549851",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "549850",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549849",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549848",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549847",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549846",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "549845",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549844",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "549843",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549842",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549841",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549840",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549839",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549838",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549837",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549836",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "549835",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549833",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549832",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "549831",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549830",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549829",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549828",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549827",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549826",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549825",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549824",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549823",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549822",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549821",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549820",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549819",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549818",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549817",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549816",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549814",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549811",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de Permanencia"
+    },
+    {
+      "caso": "549810",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549809",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549808",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "549807",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549806",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549805",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "549804",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549803",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "549802",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "549801",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549800",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549799",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "549798",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "549795",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549794",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "549793",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "549792",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "549791",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "549790",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "549789",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "549788",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549787",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549786",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "549785",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548786",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548785",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548784",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548783",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548782",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548781",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548780",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548778",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548777",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548776",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548775",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548774",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548773",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548772",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548771",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548770",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548769",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548768",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548767",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548766",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548765",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548763",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548762",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548761",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548756",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548755",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548752",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548751",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548750",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548749",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548747",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548745",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548744",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548743",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548740",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548739",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548735",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548734",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548733",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548732",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548731",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548730",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548729",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548728",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548726",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548725",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548723",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "548722",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548721",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548720",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548719",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548717",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548716",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548714",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548713",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548712",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548711",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548710",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "548706",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "548705",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "548704",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548703",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548702",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548701",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548700",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548699",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548698",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548695",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548693",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548691",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548690",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548688",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548687",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548686",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548684",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548683",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "548682",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PEP-Tutor"
+    },
+    {
+      "caso": "548681",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548679",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548678",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548677",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548676",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548675",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548674",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "548673",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548672",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548670",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "548669",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548668",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548667",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548666",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548665",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548664",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548663",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548662",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548661",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "548660",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PEP-Tutor"
+    },
+    {
+      "caso": "548659",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548658",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548657",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "548656",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548655",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548654",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548653",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548652",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548651",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548650",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548649",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548648",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia"
+    },
+    {
+      "caso": "548647",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "548645",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548644",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548643",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548642",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548640",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548639",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548638",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548637",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548636",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548635",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548634",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548633",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548632",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548631",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "548630",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548629",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548628",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548627",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548625",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548623",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548622",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548621",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548620",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548619",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548617",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548616",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548615",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548614",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548613",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548610",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548609",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548606",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548605",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "548603",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548602",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548601",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548600",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548599",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548598",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548597",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548595",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548594",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548593",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548591",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548590",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548589",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548588",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "548587",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548586",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548584",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "548583",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548582",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548581",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548580",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548579",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548578",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia"
+    },
+    {
+      "caso": "548577",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PEP-Tutor"
+    },
+    {
+      "caso": "548576",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548575",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548574",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548573",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548572",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548571",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "548570",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548569",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "548568",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548567",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548566",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548565",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548564",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548563",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548562",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548561",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548560",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548559",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548557",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548555",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548554",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548553",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548551",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548549",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548548",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548546",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548545",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia"
+    },
+    {
+      "caso": "548544",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548541",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Denuncia"
+    },
+    {
+      "caso": "548539",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548538",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548537",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548535",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548534",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548533",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548532",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548531",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548530",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548529",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548528",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548526",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548524",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de Permanencia"
+    },
+    {
+      "caso": "548523",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548522",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548521",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "548520",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548519",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548517",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548516",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548515",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548514",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "548512",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548511",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548510",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548509",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548508",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "548507",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548506",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548505",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548504",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548503",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548501",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548500",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548499",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548498",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548497",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548496",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "548495",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548494",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548492",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia"
+    },
+    {
+      "caso": "548491",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548490",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548489",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "548488",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia"
+    },
+    {
+      "caso": "548487",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548486",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548485",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548484",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "548483",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "548482",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548481",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "548480",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548479",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "548478",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "548473",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "548472",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios"
+    },
     {
       "caso": "547474",
       "fechaIngreso": "2026-12-07",
@@ -1708,7 +4480,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -1716,7 +4488,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Multas y sanciones"
     },
     {
@@ -1724,7 +4496,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "PPT"
     },
     {
@@ -1732,7 +4504,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "CMM"
     },
     {
@@ -1740,2688 +4512,16 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "CMM"
-    },
-    {
-      "caso": "541231",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Menores de edad"
-    },
-    {
-      "caso": "541230",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541228",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Citas"
-    },
-    {
-      "caso": "541227",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541221",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541217",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541216",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "541215",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541213",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "541211",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Citas"
-    },
-    {
-      "caso": "541210",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541208",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541207",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "541206",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541204",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Menores de edad"
-    },
-    {
-      "caso": "541203",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541202",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541201",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541200",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541199",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541198",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541196",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541195",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541194",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541192",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Menores de edad"
-    },
-    {
-      "caso": "541191",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541190",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541189",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541188",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541187",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "541186",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541185",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541184",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541183",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541182",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541181",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "541180",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541179",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541178",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "541177",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "541176",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541175",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541174",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541172",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541171",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541170",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Menores de edad"
-    },
-    {
-      "caso": "541169",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "541168",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541167",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541166",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541165",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541164",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541162",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541161",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541160",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541159",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "541158",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541157",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541156",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541155",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541154",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541153",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541152",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541151",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541150",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541149",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541148",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "541147",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541146",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541145",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541144",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
     },
     {
       "caso": "541143",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541142",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541140",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541139",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "541138",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541136",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541135",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541134",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "541131",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541129",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Citas"
-    },
-    {
-      "caso": "541128",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541127",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541124",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "541123",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541122",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "541121",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "541120",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541119",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541118",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541117",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541116",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "541115",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541114",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541113",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541112",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Sin categoría"
-    },
-    {
-      "caso": "541111",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541110",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541108",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541107",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541106",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541104",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "541103",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541102",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541101",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541100",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541099",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541098",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Citas"
-    },
-    {
-      "caso": "541097",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541096",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541095",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541094",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541093",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Menores de edad"
-    },
-    {
-      "caso": "541092",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541088",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541087",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "541086",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541085",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541084",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541083",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541082",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541081",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541079",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541078",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "541077",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541076",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541075",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "541074",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "541073",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541071",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "541070",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541067",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541063",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541058",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541057",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541054",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541053",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541052",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541051",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "541050",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541049",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541048",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "541047",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "541046",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541042",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541041",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "541040",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "541038",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "541035",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541033",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541032",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541031",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541030",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541029",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541026",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541025",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541024",
-      "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541023",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541022",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "541021",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541020",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541019",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541018",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541017",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "541016",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "541015",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541014",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "541013",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "541012",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "541011",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541010",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "541009",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541008",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "541007",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "541006",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "541005",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "541004",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "540009",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PEP-Tutor"
-    },
-    {
-      "caso": "540008",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "540007",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "540006",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "540005",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "540004",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "540003",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "540002",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "540001",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "540000",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539999",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "539998",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539997",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539996",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539995",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "539992",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539991",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539990",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539989",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539988",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539987",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539986",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539985",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "539984",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539983",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539982",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539981",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539980",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539979",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539977",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539976",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539975",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539973",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539972",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539971",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539970",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539968",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539966",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539965",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "539964",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539962",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539961",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539960",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539958",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "539956",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539955",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "539953",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539951",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "539950",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539949",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539948",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539947",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539945",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Menores de edad"
-    },
-    {
-      "caso": "539944",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "539943",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "539942",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "539941",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539940",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "539939",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539938",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539937",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Menores de edad"
-    },
-    {
-      "caso": "539936",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "539935",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539934",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539931",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539929",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539927",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "539926",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539925",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539923",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539919",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "539918",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539917",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "539915",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539914",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "539913",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539912",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "539909",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "539908",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539907",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539906",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539904",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "539903",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539902",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539901",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539900",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539899",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539897",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539896",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539895",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539894",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "539893",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539892",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "539890",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "539887",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539886",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539885",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539883",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "539878",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "539877",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "539876",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539875",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539874",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539873",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "539872",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539871",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539870",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "539869",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539868",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "539867",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "539866",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539863",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "539862",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539861",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "539860",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "539858",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539857",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "539853",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539852",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539851",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539849",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "539848",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539847",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539846",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539845",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539844",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539843",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539841",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "539839",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539838",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "539837",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539836",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "539835",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539833",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "539832",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Prórroga de Permanencia"
-    },
-    {
-      "caso": "539831",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539830",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "539828",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539827",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539811",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "539810",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539809",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "539806",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539805",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539804",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539803",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Citas"
-    },
-    {
-      "caso": "539802",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Citas"
-    },
-    {
-      "caso": "539801",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539800",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539799",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "539798",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "539795",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539794",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "539793",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "539792",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "539789",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "539787",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE"
-    },
-    {
-      "caso": "539786",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM"
     },
     {
       "caso": "538270",
@@ -4443,62 +4543,62 @@ window.PQRSDF_DATA = {
   "regionalAssigned": [
     {
       "regional": "Regional Andina",
-      "casos": 912
+      "casos": 915
     },
     {
       "regional": "Regional Antioquia",
-      "casos": 304
+      "casos": 317
     },
     {
       "regional": "Regional El Dorado",
-      "casos": 90
+      "casos": 88
     },
     {
       "regional": "Regional Oriente",
-      "casos": 84
+      "casos": 75
     },
     {
       "regional": "Regional Occidente",
-      "casos": 66
-    },
-    {
-      "regional": "Subdireccion Extranjeria",
-      "casos": 36
+      "casos": 63
     },
     {
       "regional": "Subdireccion Control Migratorio",
-      "casos": 34
-    },
-    {
-      "regional": "Regional Eje Cafetero",
-      "casos": 29
-    },
-    {
-      "regional": "Regional Orinoquía",
-      "casos": 24
+      "casos": 43
     },
     {
       "regional": "Regional Atlántico",
-      "casos": 21
+      "casos": 25
     },
     {
-      "regional": "Regional Nariño",
-      "casos": 15
+      "regional": "Regional Eje Cafetero",
+      "casos": 25
+    },
+    {
+      "regional": "Regional Orinoquía",
+      "casos": 23
+    },
+    {
+      "regional": "Subdireccion Extranjeria",
+      "casos": 22
     },
     {
       "regional": "Regional Caribe",
-      "casos": 13
+      "casos": 19
+    },
+    {
+      "regional": "Regional Nariño",
+      "casos": 17
     },
     {
       "regional": "Subdireccion Talento Humano",
-      "casos": 11
+      "casos": 14
     },
     {
       "regional": "Regional La Guajira",
-      "casos": 9
+      "casos": 7
     },
     {
-      "regional": "Oficina Asesora De Planeacion",
+      "regional": "Subdireccion Administrativa Y Financiera",
       "casos": 6
     },
     {
@@ -4506,19 +4606,19 @@ window.PQRSDF_DATA = {
       "casos": 6
     },
     {
-      "regional": "Subdireccion Administrativa Y Financiera",
+      "regional": "Oficina Asesora De Planeacion",
       "casos": 5
-    },
-    {
-      "regional": "Oficina Tecnologia De La Información",
-      "casos": 3
     },
     {
       "regional": "Subdireccion Control Disciplinario",
       "casos": 3
     },
     {
-      "regional": "Regional San Andres",
+      "regional": "Derechos Humanos",
+      "casos": 2
+    },
+    {
+      "regional": "Oficina Comunicaciones",
       "casos": 2
     },
     {
@@ -4526,7 +4626,11 @@ window.PQRSDF_DATA = {
       "casos": 2
     },
     {
-      "regional": "Subdireccion Verificaciones",
+      "regional": "Regional San Andres",
+      "casos": 2
+    },
+    {
+      "regional": "Oficina Tecnologia De La Información",
       "casos": 2
     },
     {
@@ -4534,38 +4638,34 @@ window.PQRSDF_DATA = {
       "casos": 1
     },
     {
-      "regional": "Derechos Humanos",
-      "casos": 1
-    },
-    {
-      "regional": "Oficina Comunicaciones",
+      "regional": "Subdireccion Verificaciones",
       "casos": 1
     }
   ],
   "categoryAssigned": [
     {
       "categoria": "Cédula de extranjería",
-      "casos": 349
+      "casos": 353
     },
     {
       "categoria": "Trámite y Servicios",
-      "casos": 287
+      "casos": 305
     },
     {
       "categoria": "PPT",
-      "casos": 259
+      "casos": 256
     },
     {
       "categoria": "Multas y sanciones",
-      "casos": 139
+      "casos": 142
     },
     {
       "categoria": "CMM",
-      "casos": 125
+      "casos": 115
     },
     {
       "categoria": "Prórroga de permanencia",
-      "casos": 95
+      "casos": 85
     },
     {
       "categoria": "SIRE",
@@ -4573,58 +4673,128 @@ window.PQRSDF_DATA = {
     },
     {
       "categoria": "Salvoconducto",
-      "casos": 66
+      "casos": 69
     },
     {
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
-      "casos": 47
+      "casos": 50
     },
     {
       "categoria": "Prórroga de Permanencia",
-      "casos": 45
-    },
-    {
-      "categoria": "Citas",
-      "casos": 43
+      "casos": 41
     },
     {
       "categoria": "Base de datos",
-      "casos": 38
+      "casos": 40
+    },
+    {
+      "categoria": "Citas",
+      "casos": 39
     },
     {
       "categoria": "Salidas/ingreso al  pais",
-      "casos": 32
+      "casos": 29
     },
     {
       "categoria": "Informacion Migración",
-      "casos": 22
-    },
-    {
-      "categoria": "PEP-Tutor",
-      "casos": 17
+      "casos": 24
     },
     {
       "categoria": "ingreso /Salidas",
-      "casos": 15
+      "casos": 18
     },
     {
       "categoria": "Menores de edad",
-      "casos": 13
+      "casos": 15
     },
     {
-      "categoria": "Denuncia",
-      "casos": 1
+      "categoria": "PEP-Tutor",
+      "casos": 15
+    },
+    {
+      "categoria": "Sin categoría",
+      "casos": 2
     },
     {
       "categoria": "Derecho de peticion",
       "casos": 1
     },
     {
-      "categoria": "Sin categoría",
+      "categoria": "Denuncia",
       "casos": 1
     }
   ],
   "assignedDetail": [
+    {
+      "caso": "548764",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "548759",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Oficina Comunicaciones",
+      "responsable": "enlaceservicio.comunicaciones",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "548757",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548754",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548741",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "548696",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548694",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "548689",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "548518",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "548513",
+      "fechaIngreso": "2026-12-07",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
     {
       "caso": "541280",
       "fechaIngreso": "2026-12-04",
@@ -4647,11 +4817,102 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de permanencia"
     },
     {
+      "caso": "541231",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "541230",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541228",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "541221",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Oriente",
+      "responsable": "enlaceservicio.oriente",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541217",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541215",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541208",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541207",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Prórroga de permanencia"
+    },
+    {
+      "caso": "541206",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
       "caso": "541205",
       "fechaIngreso": "2026-12-04",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Citas"
+    },
+    {
+      "caso": "541204",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "541203",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541201",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541200",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Multas y sanciones"
     },
     {
       "caso": "541197",
@@ -4661,11 +4922,186 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
+      "caso": "541196",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541195",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541192",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "541190",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541189",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541187",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "541186",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "541185",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541180",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Talento Humano",
+      "responsable": "enlaceservicio.subtalentohumano",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541179",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541178",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Extranjeria",
+      "responsable": "enlaceservicio.subextranjeria2",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "541175",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541174",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Talento Humano",
+      "responsable": "enlaceservicio.subtalentohumano",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "541172",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541170",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "541165",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Nariño",
+      "responsable": "enlaceservicio.narino",
+      "categoria": "Multas y sanciones"
+    },
+    {
       "caso": "541163",
       "fechaIngreso": "2026-12-04",
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia4",
       "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541160",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541157",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541154",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541149",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541145",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "541144",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541142",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541138",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541134",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Salvoconducto"
     },
     {
       "caso": "541133",
@@ -4675,11 +5111,186 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
+      "caso": "541131",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "541129",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "541128",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "ingreso /Salidas"
+    },
+    {
       "caso": "541125",
       "fechaIngreso": "2026-12-04",
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "541124",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "541119",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541115",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541112",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Sin categoría"
+    },
+    {
+      "caso": "541110",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541107",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Oriente",
+      "responsable": "enlaceservicio.oriente",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541104",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Talento Humano",
+      "responsable": "enlaceservicio.subtalentohumano",
+      "categoria": "Informacion Migración"
+    },
+    {
+      "caso": "541102",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "541101",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541100",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541096",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541094",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Orinoquía",
+      "responsable": "enlaceservicio.orinoquia",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541093",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "541092",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541086",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Oriente",
+      "responsable": "enlaceservicio.oriente",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "541085",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "541084",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541083",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio2",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "541081",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541078",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Prórroga de permanencia"
+    },
+    {
+      "caso": "541074",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "541073",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "541072",
@@ -4689,11 +5300,67 @@ window.PQRSDF_DATA = {
       "categoria": "Multas y sanciones"
     },
     {
+      "caso": "541071",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "541067",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541058",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Trámite y Servicios"
+    },
+    {
       "caso": "541055",
       "fechaIngreso": "2026-12-04",
       "grupo": "Regional Atlántico",
       "responsable": "enlaceservicio.atlantico",
       "categoria": "CMM"
+    },
+    {
+      "caso": "541052",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541051",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "541050",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541049",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "541048",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
+      "categoria": "SIRE"
     },
     {
       "caso": "541043",
@@ -4703,11 +5370,270 @@ window.PQRSDF_DATA = {
       "categoria": "SIRE"
     },
     {
+      "caso": "541042",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Trámite y Servicios"
+    },
+    {
       "caso": "541037",
       "fechaIngreso": "2026-12-04",
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541035",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541033",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541030",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "CMM"
+    },
+    {
+      "caso": "541026",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541025",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541024",
+      "fechaIngreso": "2026-12-04",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541022",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico4",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "541021",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Oriente",
+      "responsable": "enlaceservicio.oriente",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541020",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541018",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541017",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "541016",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "541014",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "541013",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "541012",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Salidas/ingreso al  pais"
+    },
+    {
+      "caso": "541010",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "541009",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "541008",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "541006",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "541005",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "540007",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Subdireccion Extranjeria",
+      "responsable": "enlaceservicio.subextranjeria2",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "540005",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "540002",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "540001",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539999",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539997",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539996",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539992",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539987",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539983",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Subdireccion Extranjeria",
+      "responsable": "enlaceservicio.subextranjeria2",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539982",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539980",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539977",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "539973",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539970",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539968",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "CMM"
     },
     {
       "caso": "539967",
@@ -4717,11 +5643,46 @@ window.PQRSDF_DATA = {
       "categoria": "Multas y sanciones"
     },
     {
+      "caso": "539965",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Nariño",
+      "responsable": "enlaceservicio.narino",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "539962",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539961",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
       "caso": "539957",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "539956",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539955",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Subdireccion Verificaciones",
+      "responsable": "enlaceservicio.subverificaciones",
+      "categoria": "SIRE"
     },
     {
       "caso": "539954",
@@ -4738,6 +5699,48 @@ window.PQRSDF_DATA = {
       "categoria": "Salvoconducto"
     },
     {
+      "caso": "539951",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Orinoquía",
+      "responsable": "enlaceservicio.orinoquia",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "539950",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539944",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "539943",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "539942",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico4",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "539934",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Cédula de extranjería"
+    },
+    {
       "caso": "539932",
       "fechaIngreso": "2026-12-03",
       "grupo": "Subdireccion Talento Humano",
@@ -4745,10 +5748,38 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
+      "caso": "539931",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT"
+    },
+    {
       "caso": "539921",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539919",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "539917",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
+      "categoria": "Prórroga de permanencia"
+    },
+    {
+      "caso": "539915",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -4759,6 +5790,90 @@ window.PQRSDF_DATA = {
       "categoria": "Menores de edad"
     },
     {
+      "caso": "539903",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539902",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539901",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia2",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "539897",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539895",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539894",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "539890",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
+      "categoria": "SIRE"
+    },
+    {
+      "caso": "539873",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Nariño",
+      "responsable": "enlaceservicio.narino",
+      "categoria": "Multas y sanciones"
+    },
+    {
+      "caso": "539871",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539869",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Subdireccion Administrativa Y Financiera",
+      "responsable": "enlaceservicio.adminfinanciera",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539868",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
+      "caso": "539867",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Prórroga de permanencia"
+    },
+    {
       "caso": "539864",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
@@ -4766,10 +5881,24 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
+      "caso": "539860",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Salvoconducto"
+    },
+    {
       "caso": "539859",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539851",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -4780,11 +5909,39 @@ window.PQRSDF_DATA = {
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
     },
     {
+      "caso": "539847",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539846",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539845",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Derechos Humanos",
+      "responsable": "enlaceservicio.derechos",
+      "categoria": "Trámite y Servicios"
+    },
+    {
       "caso": "539842",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539841",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
+      "categoria": "SIRE"
     },
     {
       "caso": "539840",
@@ -4794,6 +5951,27 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
+      "caso": "539837",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539836",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio3",
+      "categoria": "ingreso /Salidas"
+    },
+    {
+      "caso": "539835",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT"
+    },
+    {
       "caso": "539834",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
@@ -4801,11 +5979,32 @@ window.PQRSDF_DATA = {
       "categoria": "SIRE"
     },
     {
+      "caso": "539832",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Prórroga de Permanencia"
+    },
+    {
+      "caso": "539831",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
+    },
+    {
       "caso": "539829",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Atlántico",
       "responsable": "enlaceservicio.atlantico",
       "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539828",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "539826",
@@ -4829,13 +6028,6 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "539821",
-      "fechaIngreso": "2026-12-03",
-      "grupo": "Subdireccion Verificaciones",
-      "responsable": "enlaceservicio.subverificaciones",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
       "caso": "539819",
       "fechaIngreso": "2026-12-03",
       "grupo": "Subdireccion Extranjeria",
@@ -4853,7 +6045,7 @@ window.PQRSDF_DATA = {
       "caso": "539815",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -4862,6 +6054,69 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "SIRE"
+    },
+    {
+      "caso": "539811",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Salvoconducto"
+    },
+    {
+      "caso": "539810",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Menores de edad"
+    },
+    {
+      "caso": "539809",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina3",
+      "categoria": "PPT"
+    },
+    {
+      "caso": "539806",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico",
+      "categoria": "Base de datos"
+    },
+    {
+      "caso": "539804",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539803",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
+      "categoria": "Citas"
+    },
+    {
+      "caso": "539800",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Nariño",
+      "responsable": "enlaceservicio.narino",
+      "categoria": "Trámite y Servicios"
+    },
+    {
+      "caso": "539794",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina8",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "539789",
+      "fechaIngreso": "2026-12-03",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "CMM"
     },
     {
       "caso": "539785",
@@ -4881,14 +6136,14 @@ window.PQRSDF_DATA = {
       "caso": "539775",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
     },
     {
       "caso": "539772",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -4909,28 +6164,28 @@ window.PQRSDF_DATA = {
       "caso": "539764",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina9",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
     },
     {
       "caso": "539763",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
     },
     {
       "caso": "539762",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios"
     },
     {
       "caso": "539760",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE"
     },
     {
@@ -4944,14 +6199,14 @@ window.PQRSDF_DATA = {
       "caso": "539757",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
     },
     {
       "caso": "539755",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -4962,17 +6217,10 @@ window.PQRSDF_DATA = {
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
     },
     {
-      "caso": "539750",
-      "fechaIngreso": "2026-12-03",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "539747",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Multas y sanciones"
     },
     {
@@ -4986,35 +6234,35 @@ window.PQRSDF_DATA = {
       "caso": "539742",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Informacion Migración"
     },
     {
       "caso": "539741",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Salvoconducto"
     },
     {
       "caso": "539736",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "539735",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
     },
     {
       "caso": "539733",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5037,13 +6285,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "539724",
-      "fechaIngreso": "2026-12-03",
-      "grupo": "Regional Nariño",
-      "responsable": "enlaceservicio.narino",
-      "categoria": "SIRE"
     },
     {
       "caso": "539715",
@@ -5076,8 +6317,8 @@ window.PQRSDF_DATA = {
     {
       "caso": "539707",
       "fechaIngreso": "2026-12-03",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5112,21 +6353,21 @@ window.PQRSDF_DATA = {
       "caso": "539695",
       "fechaIngreso": "2026-12-03",
       "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio3",
       "categoria": "Trámite y Servicios"
     },
     {
       "caso": "539692",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Salidas/ingreso al  pais"
     },
     {
       "caso": "539691",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE"
     },
     {
@@ -5147,7 +6388,7 @@ window.PQRSDF_DATA = {
       "caso": "539685",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -5161,7 +6402,7 @@ window.PQRSDF_DATA = {
       "caso": "539683",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
     },
     {
@@ -5175,21 +6416,21 @@ window.PQRSDF_DATA = {
       "caso": "539679",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
       "caso": "539676",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina12",
       "categoria": "Prórroga de Permanencia"
     },
     {
       "caso": "539674",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina12",
       "categoria": "Prórroga de permanencia"
     },
     {
@@ -5203,7 +6444,7 @@ window.PQRSDF_DATA = {
       "caso": "539671",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE"
     },
     {
@@ -5238,7 +6479,7 @@ window.PQRSDF_DATA = {
       "caso": "539658",
       "fechaIngreso": "2026-12-03",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -5273,7 +6514,7 @@ window.PQRSDF_DATA = {
       "caso": "539651",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "CMM"
     },
     {
@@ -5287,7 +6528,7 @@ window.PQRSDF_DATA = {
       "caso": "539649",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Citas"
     },
     {
@@ -5308,21 +6549,21 @@ window.PQRSDF_DATA = {
       "caso": "539646",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Salvoconducto"
     },
     {
       "caso": "539645",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
     },
     {
       "caso": "539637",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Salvoconducto"
     },
     {
@@ -5343,7 +6584,7 @@ window.PQRSDF_DATA = {
       "caso": "539633",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Salvoconducto"
     },
     {
@@ -5371,7 +6612,7 @@ window.PQRSDF_DATA = {
       "caso": "539627",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Multas y sanciones"
     },
     {
@@ -5385,14 +6626,14 @@ window.PQRSDF_DATA = {
       "caso": "538623",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de Permanencia"
     },
     {
       "caso": "538622",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5413,7 +6654,7 @@ window.PQRSDF_DATA = {
       "caso": "538618",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5427,7 +6668,7 @@ window.PQRSDF_DATA = {
       "caso": "538613",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5441,56 +6682,49 @@ window.PQRSDF_DATA = {
       "caso": "538608",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
     },
     {
       "caso": "538606",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina9",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "538604",
-      "fechaIngreso": "2026-12-02",
-      "grupo": "Regional Orinoquía",
-      "responsable": "enlaceservicio.orinoquia",
-      "categoria": "Salvoconducto"
     },
     {
       "caso": "538603",
       "fechaIngreso": "2026-12-02",
       "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio2",
       "categoria": "Trámite y Servicios"
     },
     {
       "caso": "538599",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
     },
     {
       "caso": "538596",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones"
     },
     {
       "caso": "538593",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
     },
     {
       "caso": "538591",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "CMM"
     },
     {
@@ -5504,7 +6738,7 @@ window.PQRSDF_DATA = {
       "caso": "538589",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
     },
     {
@@ -5525,14 +6759,14 @@ window.PQRSDF_DATA = {
       "caso": "538584",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones"
     },
     {
       "caso": "538583",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5567,14 +6801,14 @@ window.PQRSDF_DATA = {
       "caso": "538568",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
     },
     {
       "caso": "538565",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia"
     },
     {
@@ -5588,21 +6822,21 @@ window.PQRSDF_DATA = {
       "caso": "538563",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
     },
     {
       "caso": "538560",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "Citas"
     },
     {
       "caso": "538559",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE"
     },
     {
@@ -5616,7 +6850,7 @@ window.PQRSDF_DATA = {
       "caso": "538553",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "SIRE"
     },
     {
@@ -5637,22 +6871,15 @@ window.PQRSDF_DATA = {
       "caso": "538547",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
     },
     {
       "caso": "538541",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "538538",
-      "fechaIngreso": "2026-12-02",
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio2",
-      "categoria": "Trámite y Servicios"
     },
     {
       "caso": "538537",
@@ -5665,7 +6892,7 @@ window.PQRSDF_DATA = {
       "caso": "538535",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "Prórroga de permanencia"
     },
     {
@@ -5686,7 +6913,7 @@ window.PQRSDF_DATA = {
       "caso": "538531",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5700,7 +6927,7 @@ window.PQRSDF_DATA = {
       "caso": "538527",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -5746,13 +6973,6 @@ window.PQRSDF_DATA = {
       "categoria": "Multas y sanciones"
     },
     {
-      "caso": "538503",
-      "fechaIngreso": "2026-12-02",
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio2",
-      "categoria": "Menores de edad"
-    },
-    {
       "caso": "538501",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Eje Cafetero",
@@ -5763,7 +6983,7 @@ window.PQRSDF_DATA = {
       "caso": "538499",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5777,7 +6997,7 @@ window.PQRSDF_DATA = {
       "caso": "538496",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Citas"
     },
     {
@@ -5791,21 +7011,21 @@ window.PQRSDF_DATA = {
       "caso": "538489",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Trámite y Servicios"
     },
     {
       "caso": "538488",
       "fechaIngreso": "2026-12-02",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
     },
     {
       "caso": "538485",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Salvoconducto"
     },
     {
@@ -5816,38 +7036,31 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "538476",
-      "fechaIngreso": "2026-12-02",
-      "grupo": "Regional Orinoquía",
-      "responsable": "enlaceservicio.orinoquia",
-      "categoria": "PPT"
-    },
-    {
       "caso": "538475",
       "fechaIngreso": "2026-12-02",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "538473",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Multas y sanciones"
     },
     {
       "caso": "538468",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
     },
     {
       "caso": "538463",
       "fechaIngreso": "2026-12-02",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Prórroga de permanencia"
     },
     {
@@ -5856,13 +7069,6 @@ window.PQRSDF_DATA = {
       "grupo": "Subdireccion Control Migratorio",
       "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "538454",
-      "fechaIngreso": "2026-12-02",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente2",
-      "categoria": "PEP-Tutor"
     },
     {
       "caso": "538453",
@@ -5875,35 +7081,35 @@ window.PQRSDF_DATA = {
       "caso": "538451",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "CMM"
     },
     {
       "caso": "538444",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "CMM"
     },
     {
       "caso": "538443",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "538441",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina10",
       "categoria": "SIRE"
     },
     {
       "caso": "538440",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5924,7 +7130,7 @@ window.PQRSDF_DATA = {
       "caso": "538433",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "CMM"
     },
     {
@@ -5938,7 +7144,7 @@ window.PQRSDF_DATA = {
       "caso": "538427",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -5973,7 +7179,7 @@ window.PQRSDF_DATA = {
       "caso": "538411",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -6008,21 +7214,14 @@ window.PQRSDF_DATA = {
       "caso": "538397",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "538395",
-      "fechaIngreso": "2026-12-02",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "538393",
       "fechaIngreso": "2026-12-02",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "CMM"
     },
     {
@@ -6036,7 +7235,7 @@ window.PQRSDF_DATA = {
       "caso": "538390",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
     },
     {
@@ -6049,15 +7248,15 @@ window.PQRSDF_DATA = {
     {
       "caso": "538387",
       "fechaIngreso": "2026-12-02",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Salvoconducto"
     },
     {
       "caso": "538385",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -6071,14 +7270,14 @@ window.PQRSDF_DATA = {
       "caso": "538383",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
     },
     {
       "caso": "538382",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -6106,7 +7305,7 @@ window.PQRSDF_DATA = {
       "caso": "538373",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -6134,7 +7333,7 @@ window.PQRSDF_DATA = {
       "caso": "538354",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "PPT"
     },
     {
@@ -6162,14 +7361,14 @@ window.PQRSDF_DATA = {
       "caso": "538344",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Multas y sanciones"
     },
     {
       "caso": "538343",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -6183,7 +7382,7 @@ window.PQRSDF_DATA = {
       "caso": "538333",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Salvoconducto"
     },
     {
@@ -6211,28 +7410,28 @@ window.PQRSDF_DATA = {
       "caso": "538321",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "538319",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de Permanencia"
     },
     {
       "caso": "538318",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "Informacion Migración"
     },
     {
       "caso": "538316",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia"
     },
     {
@@ -6253,7 +7452,7 @@ window.PQRSDF_DATA = {
       "caso": "538313",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -6274,35 +7473,35 @@ window.PQRSDF_DATA = {
       "caso": "538306",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Trámite y Servicios"
     },
     {
       "caso": "538301",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina7",
       "categoria": "SIRE"
     },
     {
       "caso": "538297",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
     },
     {
       "caso": "538291",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
     },
     {
       "caso": "538288",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "CMM"
     },
     {
@@ -6316,28 +7515,28 @@ window.PQRSDF_DATA = {
       "caso": "538278",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Citas"
     },
     {
       "caso": "538277",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "PPT"
     },
     {
       "caso": "538276",
       "fechaIngreso": "2026-12-02",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
     },
     {
       "caso": "538260",
       "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -6390,25 +7589,11 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de permanencia"
     },
     {
-      "caso": "537245",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio3",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
       "caso": "537244",
       "fechaIngreso": "2026-12-01",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "537243",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio",
-      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
     },
     {
       "caso": "537240",
@@ -6484,7 +7669,7 @@ window.PQRSDF_DATA = {
       "caso": "537215",
       "fechaIngreso": "2026-12-01",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Prórroga de Permanencia"
     },
     {
@@ -6579,13 +7764,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "537190",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio3",
-      "categoria": "Trámite y Servicios"
-    },
-    {
       "caso": "537185",
       "fechaIngreso": "2026-12-01",
       "grupo": "Regional Eje Cafetero",
@@ -6598,13 +7776,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Citas"
-    },
-    {
-      "caso": "537179",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "CMM"
     },
     {
       "caso": "537177",
@@ -6936,13 +8107,6 @@ window.PQRSDF_DATA = {
       "categoria": "CMM"
     },
     {
-      "caso": "537056",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "CMM"
-    },
-    {
       "caso": "537054",
       "fechaIngreso": "2026-12-01",
       "grupo": "Regional El Dorado",
@@ -6971,13 +8135,6 @@ window.PQRSDF_DATA = {
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
     },
     {
-      "caso": "537048",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Regional La Guajira",
-      "responsable": "enlaceservicio.laguajira",
-      "categoria": "PPT"
-    },
-    {
       "caso": "537034",
       "fechaIngreso": "2026-12-01",
       "grupo": "Regional Andina",
@@ -6999,13 +8156,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "537026",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente2",
-      "categoria": "SIRE"
-    },
-    {
       "caso": "537025",
       "fechaIngreso": "2026-12-01",
       "grupo": "Regional Andina",
@@ -7020,17 +8170,10 @@ window.PQRSDF_DATA = {
       "categoria": "Salidas/ingreso al  pais"
     },
     {
-      "caso": "537022",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
       "caso": "537021",
       "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio3",
       "categoria": "Prórroga de Permanencia"
     },
     {
@@ -7141,16 +8284,9 @@ window.PQRSDF_DATA = {
     {
       "caso": "536967",
       "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Prórroga de Permanencia"
-    },
-    {
-      "caso": "536966",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
-      "categoria": "CMM"
     },
     {
       "caso": "536956",
@@ -7169,8 +8305,8 @@ window.PQRSDF_DATA = {
     {
       "caso": "536951",
       "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -7253,22 +8389,15 @@ window.PQRSDF_DATA = {
     {
       "caso": "536902",
       "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio3",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "536892",
-      "fechaIngreso": "2026-12-01",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente2",
-      "categoria": "SIRE"
     },
     {
       "caso": "536891",
       "fechaIngreso": "2026-12-01",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
       "categoria": "Prórroga de Permanencia"
     },
     {
@@ -7312,13 +8441,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "535876",
-      "fechaIngreso": "2026-11-30",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
-      "categoria": "PPT"
     },
     {
       "caso": "535874",
@@ -7368,13 +8490,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "Informacion Migración"
-    },
-    {
-      "caso": "535861",
-      "fechaIngreso": "2026-11-30",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
-      "categoria": "PPT"
     },
     {
       "caso": "535860",
@@ -7508,13 +8623,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "CMM"
-    },
-    {
-      "caso": "534843",
-      "fechaIngreso": "2026-11-30",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente2",
-      "categoria": "PEP-Tutor"
     },
     {
       "caso": "534840",
@@ -7678,13 +8786,6 @@ window.PQRSDF_DATA = {
       "categoria": "SIRE"
     },
     {
-      "caso": "534788",
-      "fechaIngreso": "2026-11-30",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "CMM"
-    },
-    {
       "caso": "534782",
       "fechaIngreso": "2026-11-30",
       "grupo": "Regional Andina",
@@ -7694,8 +8795,8 @@ window.PQRSDF_DATA = {
     {
       "caso": "534781",
       "fechaIngreso": "2026-11-30",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "CMM"
     },
     {
@@ -7750,8 +8851,8 @@ window.PQRSDF_DATA = {
     {
       "caso": "534744",
       "fechaIngreso": "2026-11-30",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "CMM"
     },
     {
@@ -7900,13 +9001,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Base de datos"
-    },
-    {
-      "caso": "534691",
-      "fechaIngreso": "2026-11-30",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
-      "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "534690",
@@ -8156,8 +9250,8 @@ window.PQRSDF_DATA = {
     {
       "caso": "534560",
       "fechaIngreso": "2026-11-30",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina9",
+      "grupo": "Subdireccion Extranjeria",
+      "responsable": "enlaceservicio.subextranjeria2",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -8588,13 +9682,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "530395",
-      "fechaIngreso": "2026-11-28",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina9",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "530394",
       "fechaIngreso": "2026-11-28",
       "grupo": "Regional Occidente",
@@ -8611,8 +9698,8 @@ window.PQRSDF_DATA = {
     {
       "caso": "530391",
       "fechaIngreso": "2026-11-28",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -8630,25 +9717,11 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "530387",
-      "fechaIngreso": "2026-11-28",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
-      "categoria": "PPT"
-    },
-    {
       "caso": "530386",
       "fechaIngreso": "2026-11-28",
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "530384",
-      "fechaIngreso": "2026-11-28",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "Menores de edad"
     },
     {
       "caso": "530383",
@@ -8730,8 +9803,8 @@ window.PQRSDF_DATA = {
     {
       "caso": "528373",
       "fechaIngreso": "2026-11-27",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de Permanencia"
     },
     {
@@ -8952,13 +10025,6 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "528288",
-      "fechaIngreso": "2026-11-27",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "Salvoconducto"
-    },
-    {
       "caso": "528280",
       "fechaIngreso": "2026-11-27",
       "grupo": "Regional Andina",
@@ -8980,13 +10046,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "528263",
-      "fechaIngreso": "2026-11-27",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "Prórroga de Permanencia"
-    },
-    {
       "caso": "528260",
       "fechaIngreso": "2026-11-27",
       "grupo": "Regional Andina",
@@ -9006,13 +10065,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "528255",
-      "fechaIngreso": "2026-11-27",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "528253",
@@ -9041,13 +10093,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia3",
       "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "528248",
-      "fechaIngreso": "2026-11-27",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "Trámite y Servicios"
     },
     {
       "caso": "528247",
@@ -9176,17 +10221,10 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "528197",
-      "fechaIngreso": "2026-11-27",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "528195",
       "fechaIngreso": "2026-11-27",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -9377,13 +10415,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina7",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "527072",
-      "fechaIngreso": "2026-11-26",
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
-      "categoria": "Base de datos"
     },
     {
       "caso": "527071",
@@ -9596,13 +10627,6 @@ window.PQRSDF_DATA = {
       "categoria": "SIRE"
     },
     {
-      "caso": "525988",
-      "fechaIngreso": "2026-11-26",
-      "grupo": "Subdireccion Verificaciones",
-      "responsable": "enlaceservicio.subverificaciones",
-      "categoria": "SIRE"
-    },
-    {
       "caso": "525985",
       "fechaIngreso": "2026-11-26",
       "grupo": "Subdireccion Talento Humano",
@@ -9706,13 +10730,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional La Guajira",
       "responsable": "enlaceservicio.laguajira",
       "categoria": "PPT"
-    },
-    {
-      "caso": "525903",
-      "fechaIngreso": "2026-11-26",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "525902",
@@ -9981,13 +10998,6 @@ window.PQRSDF_DATA = {
       "categoria": "Informacion Migración"
     },
     {
-      "caso": "525764",
-      "fechaIngreso": "2026-11-26",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
-      "categoria": "PPT"
-    },
-    {
       "caso": "525763",
       "fechaIngreso": "2026-11-26",
       "grupo": "Regional Oriente",
@@ -10236,7 +11246,7 @@ window.PQRSDF_DATA = {
       "caso": "523664",
       "fechaIngreso": "2026-11-25",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "CMM"
     },
     {
@@ -10345,17 +11355,17 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de permanencia"
     },
     {
-      "caso": "523629",
-      "fechaIngreso": "2026-11-25",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "523630",
       "fechaIngreso": "2026-11-25",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
+      "categoria": "Cédula de extranjería"
+    },
+    {
+      "caso": "523629",
+      "fechaIngreso": "2026-11-25",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -10578,8 +11588,8 @@ window.PQRSDF_DATA = {
     {
       "caso": "523535",
       "fechaIngreso": "2026-11-25",
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio2",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Multas y sanciones"
     },
     {
@@ -10588,13 +11598,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "523531",
-      "fechaIngreso": "2026-11-25",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Multas y sanciones"
     },
     {
       "caso": "523524",
@@ -10954,20 +11957,6 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "523352",
-      "fechaIngreso": "2026-11-25",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "523351",
-      "fechaIngreso": "2026-11-25",
-      "grupo": "Regional La Guajira",
-      "responsable": "enlaceservicio.laguajira",
-      "categoria": "PPT"
-    },
-    {
       "caso": "523350",
       "fechaIngreso": "2026-11-25",
       "grupo": "Regional Andina",
@@ -10994,13 +11983,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "523332",
-      "fechaIngreso": "2026-11-25",
-      "grupo": "Regional Eje Cafetero",
-      "responsable": "enlaceservicio.ejecafetero",
-      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "523331",
@@ -11395,13 +12377,6 @@ window.PQRSDF_DATA = {
       "categoria": "Multas y sanciones"
     },
     {
-      "caso": "521149",
-      "fechaIngreso": "2026-11-24",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
-      "categoria": "PPT"
-    },
-    {
       "caso": "521134",
       "fechaIngreso": "2026-11-24",
       "grupo": "Oficina Asesora De Planeacion",
@@ -11612,13 +12587,6 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "521000",
-      "fechaIngreso": "2026-11-24",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "Trámite y Servicios"
-    },
-    {
       "caso": "520993",
       "fechaIngreso": "2026-11-24",
       "grupo": "Regional Andina",
@@ -11645,13 +12613,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "520977",
-      "fechaIngreso": "2026-11-24",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "Trámite y Servicios"
     },
     {
       "caso": "520976",
@@ -11689,13 +12650,6 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de Permanencia"
     },
     {
-      "caso": "520957",
-      "fechaIngreso": "2026-11-24",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "Multas y sanciones"
-    },
-    {
       "caso": "520956",
       "fechaIngreso": "2026-11-24",
       "grupo": "Regional Andina",
@@ -11715,13 +12669,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "520941",
-      "fechaIngreso": "2026-11-24",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
-      "categoria": "PPT"
     },
     {
       "caso": "520938",
@@ -11759,13 +12706,6 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "520923",
-      "fechaIngreso": "2026-11-24",
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio",
-      "categoria": "Menores de edad"
-    },
-    {
       "caso": "520918",
       "fechaIngreso": "2026-11-24",
       "grupo": "Regional Antioquia",
@@ -11785,13 +12725,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "520914",
-      "fechaIngreso": "2026-11-24",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "Citas"
     },
     {
       "caso": "520905",
@@ -11843,13 +12776,6 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "520886",
-      "fechaIngreso": "2026-11-24",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "Citas"
-    },
-    {
       "caso": "519879",
       "fechaIngreso": "2026-11-24",
       "grupo": "Regional Andina",
@@ -11869,13 +12795,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "519872",
-      "fechaIngreso": "2026-11-24",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "Citas"
     },
     {
       "caso": "519871",
@@ -11902,7 +12821,7 @@ window.PQRSDF_DATA = {
       "caso": "519868",
       "fechaIngreso": "2026-11-23",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "PPT"
     },
     {
@@ -12151,13 +13070,6 @@ window.PQRSDF_DATA = {
       "categoria": "Informacion Migración"
     },
     {
-      "caso": "518775",
-      "fechaIngreso": "2026-11-23",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "SIRE"
-    },
-    {
       "caso": "518773",
       "fechaIngreso": "2026-11-23",
       "grupo": "Regional Andina",
@@ -12219,13 +13131,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "518738",
-      "fechaIngreso": "2026-11-23",
-      "grupo": "Oficina Asesora De Planeacion",
-      "responsable": "enlaceservicio.planeacion",
-      "categoria": "Base de datos"
     },
     {
       "caso": "518737",
@@ -12396,13 +13301,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "518619",
-      "fechaIngreso": "2026-11-23",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
-      "categoria": "PPT"
-    },
-    {
       "caso": "518615",
       "fechaIngreso": "2026-11-23",
       "grupo": "Regional Andina",
@@ -12422,13 +13320,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Base de datos"
-    },
-    {
-      "caso": "518599",
-      "fechaIngreso": "2026-11-23",
-      "grupo": "Regional Atlántico",
-      "responsable": "enlaceservicio.atlantico3",
-      "categoria": "PPT"
     },
     {
       "caso": "518588",
@@ -12823,13 +13714,6 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "516398",
-      "fechaIngreso": "2026-11-22",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "Trámite y Servicios"
-    },
-    {
       "caso": "516394",
       "fechaIngreso": "2026-11-22",
       "grupo": "Regional Antioquia",
@@ -12840,7 +13724,7 @@ window.PQRSDF_DATA = {
       "caso": "516387",
       "fechaIngreso": "2026-11-22",
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia2",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -13012,17 +13896,10 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "514313",
-      "fechaIngreso": "2026-11-20",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
-      "categoria": "PPT"
-    },
-    {
       "caso": "514311",
       "fechaIngreso": "2026-11-20",
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina12",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
     },
     {
@@ -13474,13 +14351,6 @@ window.PQRSDF_DATA = {
       "categoria": "SIRE"
     },
     {
-      "caso": "513098",
-      "fechaIngreso": "2026-11-20",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "Trámite y Servicios"
-    },
-    {
       "caso": "513097",
       "fechaIngreso": "2026-11-20",
       "grupo": "Regional Andina",
@@ -13763,8 +14633,8 @@ window.PQRSDF_DATA = {
     {
       "caso": "511991",
       "fechaIngreso": "2026-11-20",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "SIRE"
     },
     {
@@ -13817,13 +14687,6 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de permanencia"
     },
     {
-      "caso": "511966",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
       "caso": "511965",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Andina",
@@ -13850,13 +14713,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "511957",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "511954",
@@ -13901,20 +14757,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "510948",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Oficina Tecnologia De La Información",
-      "responsable": "enlaceservicio.otin",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "510946",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
       "caso": "510945",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Andina",
@@ -13936,39 +14778,11 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "510937",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "510936",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "ingreso /Salidas"
-    },
-    {
       "caso": "510935",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "510933",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "510929",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Atlántico",
-      "responsable": "enlaceservicio.atlantico3",
-      "categoria": "Trámite y Servicios"
     },
     {
       "caso": "510927",
@@ -13999,13 +14813,6 @@ window.PQRSDF_DATA = {
       "categoria": "Citas"
     },
     {
-      "caso": "510922",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
       "caso": "510919",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Antioquia",
@@ -14034,13 +14841,6 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de permanencia"
     },
     {
-      "caso": "510910",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Prórroga de Permanencia"
-    },
-    {
       "caso": "510908",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Andina",
@@ -14060,13 +14860,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "510903",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Prórroga de Permanencia"
     },
     {
       "caso": "510901",
@@ -14130,13 +14923,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "510869",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "CMM"
     },
     {
       "caso": "510866",
@@ -14223,20 +15009,6 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "510781",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "510769",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "PPT"
-    },
-    {
       "caso": "510763",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Andina",
@@ -14279,32 +15051,11 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de permanencia"
     },
     {
-      "caso": "510734",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "Multas y sanciones"
-    },
-    {
       "caso": "510733",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros"
-    },
-    {
-      "caso": "510731",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "510728",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "510721",
@@ -14342,25 +15093,11 @@ window.PQRSDF_DATA = {
       "categoria": "SIRE"
     },
     {
-      "caso": "510696",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "Multas y sanciones"
-    },
-    {
       "caso": "510691",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "CMM"
-    },
-    {
-      "caso": "510687",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Salvoconducto"
     },
     {
       "caso": "510686",
@@ -14440,13 +15177,6 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "510648",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "SIRE"
-    },
-    {
       "caso": "510647",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Andina",
@@ -14510,13 +15240,6 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "510608",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "510605",
       "fechaIngreso": "2026-11-19",
       "grupo": "Regional Andina",
@@ -14529,13 +15252,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PEP-Tutor"
-    },
-    {
-      "caso": "510601",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "CMM"
     },
     {
       "caso": "510600",
@@ -14566,20 +15282,6 @@ window.PQRSDF_DATA = {
       "categoria": "Salvoconducto"
     },
     {
-      "caso": "510568",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "510566",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "SIRE"
-    },
-    {
       "caso": "510549",
       "fechaIngreso": "2026-11-19",
       "grupo": "Subdireccion Administrativa Y Financiera",
@@ -14608,13 +15310,6 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "510543",
-      "fechaIngreso": "2026-11-19",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "510535",
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Andina",
@@ -14629,25 +15324,11 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "510526",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "510525",
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "CMM"
-    },
-    {
-      "caso": "510524",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "SIRE"
     },
     {
       "caso": "510521",
@@ -14678,13 +15359,6 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de permanencia"
     },
     {
-      "caso": "509514",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Citas"
-    },
-    {
       "caso": "509513",
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Occidente",
@@ -14697,13 +15371,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "509494",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "Trámite y Servicios"
     },
     {
       "caso": "509479",
@@ -14727,48 +15394,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "509466",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "509453",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "509447",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "509442",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "509440",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "509439",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "PPT"
-    },
-    {
       "caso": "509430",
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Andina",
@@ -14781,13 +15406,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia3",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "509408",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "SIRE"
     },
     {
       "caso": "509396",
@@ -14823,13 +15441,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "509377",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "509375",
@@ -14888,25 +15499,11 @@ window.PQRSDF_DATA = {
       "categoria": "CMM"
     },
     {
-      "caso": "509317",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "Multas y sanciones"
-    },
-    {
       "caso": "509314",
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia3",
       "categoria": "CMM"
-    },
-    {
-      "caso": "509313",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "509312",
@@ -14923,31 +15520,10 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "509303",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "PPT"
-    },
-    {
-      "caso": "509298",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "CMM"
-    },
-    {
       "caso": "509296",
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia3",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "509293",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -14979,27 +15555,6 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "509241",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "Base de datos"
-    },
-    {
-      "caso": "509239",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Citas"
-    },
-    {
-      "caso": "509238",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
-      "categoria": "SIRE"
-    },
-    {
       "caso": "509237",
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Antioquia",
@@ -15012,13 +15567,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina7",
       "categoria": "SIRE"
-    },
-    {
-      "caso": "509225",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Citas"
     },
     {
       "caso": "509217",
@@ -15098,13 +15646,6 @@ window.PQRSDF_DATA = {
       "categoria": "Multas y sanciones"
     },
     {
-      "caso": "509177",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "509172",
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Antioquia",
@@ -15119,25 +15660,11 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "509154",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "509136",
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia4",
       "categoria": "SIRE"
-    },
-    {
-      "caso": "509134",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "509132",
@@ -15166,20 +15693,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "509108",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "509105",
-      "fechaIngreso": "2026-11-18",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "CMM"
     },
     {
       "caso": "509101",
@@ -15214,13 +15727,6 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-11-18",
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia3",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "509090",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -15259,25 +15765,11 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "509073",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "CMM"
-    },
-    {
       "caso": "508074",
       "fechaIngreso": "2026-11-17",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "508072",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Trámite y Servicios"
     },
     {
       "caso": "508070",
@@ -15287,45 +15779,10 @@ window.PQRSDF_DATA = {
       "categoria": "CMM"
     },
     {
-      "caso": "508065",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "508064",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "508063",
       "fechaIngreso": "2026-11-17",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "508060",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Citas"
-    },
-    {
-      "caso": "508056",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "508055",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
       "categoria": "Trámite y Servicios"
     },
     {
@@ -15371,20 +15828,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "508027",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "508025",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "508015",
       "fechaIngreso": "2026-11-17",
       "grupo": "Regional Andina",
@@ -15420,13 +15863,6 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de permanencia"
     },
     {
-      "caso": "507990",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "507976",
       "fechaIngreso": "2026-11-17",
       "grupo": "Regional Andina",
@@ -15448,13 +15884,6 @@ window.PQRSDF_DATA = {
       "categoria": "SIRE"
     },
     {
-      "caso": "507964",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "CMM"
-    },
-    {
       "caso": "507961",
       "fechaIngreso": "2026-11-17",
       "grupo": "Regional Andina",
@@ -15474,13 +15903,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia3",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "507944",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "507936",
@@ -15511,13 +15933,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "507928",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "CMM"
-    },
-    {
       "caso": "507926",
       "fechaIngreso": "2026-11-17",
       "grupo": "Regional Andina",
@@ -15532,24 +15947,10 @@ window.PQRSDF_DATA = {
       "categoria": "Cédula de extranjería"
     },
     {
-      "caso": "507923",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Multas y sanciones"
-    },
-    {
       "caso": "507913",
       "fechaIngreso": "2026-11-17",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "507891",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería"
     },
     {
@@ -15558,13 +15959,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "507882",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Prórroga de Permanencia"
     },
     {
       "caso": "507874",
@@ -15600,13 +15994,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia3",
       "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "507845",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Prórroga de Permanencia"
     },
     {
       "caso": "507834",
@@ -15672,32 +16059,11 @@ window.PQRSDF_DATA = {
       "categoria": "Prórroga de Permanencia"
     },
     {
-      "caso": "507768",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "ingreso /Salidas"
-    },
-    {
-      "caso": "507761",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "Trámite y Servicios"
-    },
-    {
       "caso": "507753",
       "fechaIngreso": "2026-11-17",
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "507745",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Salvoconducto"
     },
     {
       "caso": "507728",
@@ -15742,13 +16108,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "507691",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
       "caso": "507690",
       "fechaIngreso": "2026-11-17",
       "grupo": "Regional Andina",
@@ -15761,13 +16120,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "CMM"
-    },
-    {
-      "caso": "507655",
-      "fechaIngreso": "2026-11-17",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Salidas/ingreso al  pais"
     },
     {
       "caso": "507648",
@@ -15798,25 +16150,11 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "506603",
-      "fechaIngreso": "2026-11-16",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
       "caso": "506586",
       "fechaIngreso": "2026-11-16",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "506583",
-      "fechaIngreso": "2026-11-16",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "506564",
@@ -15875,32 +16213,11 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "506534",
-      "fechaIngreso": "2026-11-16",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "505526",
-      "fechaIngreso": "2026-11-15",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "ingreso /Salidas"
-    },
-    {
       "caso": "505521",
       "fechaIngreso": "2026-11-15",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "505516",
-      "fechaIngreso": "2026-11-15",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "505497",
@@ -15917,39 +16234,11 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "505494",
-      "fechaIngreso": "2026-11-15",
-      "grupo": "Regional Nariño",
-      "responsable": "enlaceservicio.narino",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "505492",
-      "fechaIngreso": "2026-11-15",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "CMM"
-    },
-    {
       "caso": "505490",
       "fechaIngreso": "2026-11-15",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "505488",
-      "fechaIngreso": "2026-11-15",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "504485",
-      "fechaIngreso": "2026-11-15",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "504484",
@@ -15959,25 +16248,11 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "504483",
-      "fechaIngreso": "2026-11-14",
-      "grupo": "Regional El Dorado",
-      "responsable": "enlaceservicio.eldorado",
-      "categoria": "Multas y sanciones"
-    },
-    {
       "caso": "504482",
       "fechaIngreso": "2026-11-14",
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina3",
       "categoria": "PPT"
-    },
-    {
-      "caso": "503481",
-      "fechaIngreso": "2026-11-14",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "503463",
@@ -15994,20 +16269,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "503459",
-      "fechaIngreso": "2026-11-14",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "503454",
-      "fechaIngreso": "2026-11-14",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Trámite y Servicios"
-    },
-    {
       "caso": "503449",
       "fechaIngreso": "2026-11-14",
       "grupo": "Regional Oriente",
@@ -16022,32 +16283,11 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "502431",
-      "fechaIngreso": "2026-11-14",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "PPT"
-    },
-    {
       "caso": "502429",
       "fechaIngreso": "2026-11-13",
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "502421",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Prórroga de permanencia"
-    },
-    {
-      "caso": "502419",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "PPT"
     },
     {
       "caso": "501411",
@@ -16062,20 +16302,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Caribe",
       "responsable": "enlaceservicio.caribe",
       "categoria": "PPT"
-    },
-    {
-      "caso": "501407",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "501387",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Cédula de extranjería"
     },
     {
       "caso": "501376",
@@ -16099,20 +16325,6 @@ window.PQRSDF_DATA = {
       "categoria": "PPT"
     },
     {
-      "caso": "501315",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Trámite y Servicios"
-    },
-    {
-      "caso": "501284",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "PPT"
-    },
-    {
       "caso": "501282",
       "fechaIngreso": "2026-11-13",
       "grupo": "Regional Antioquia",
@@ -16127,20 +16339,6 @@ window.PQRSDF_DATA = {
       "categoria": "Multas y sanciones"
     },
     {
-      "caso": "501257",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Salvoconducto"
-    },
-    {
-      "caso": "501240",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Cédula de extranjería"
-    },
-    {
       "caso": "501228",
       "fechaIngreso": "2026-11-13",
       "grupo": "Regional Antioquia",
@@ -16148,25 +16346,11 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "501217",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Salidas/ingreso al  pais"
-    },
-    {
       "caso": "501212",
       "fechaIngreso": "2026-11-13",
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Salidas/ingreso al  pais"
-    },
-    {
-      "caso": "501199",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Prórroga de permanencia"
     },
     {
       "caso": "501198",
@@ -16232,13 +16416,6 @@ window.PQRSDF_DATA = {
       "categoria": "SIRE"
     },
     {
-      "caso": "501110",
-      "fechaIngreso": "2026-11-13",
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
-      "categoria": "Trámite y Servicios"
-    },
-    {
       "caso": "500058",
       "fechaIngreso": "2026-11-12",
       "grupo": "Regional Antioquia",
@@ -16295,34 +16472,6 @@ window.PQRSDF_DATA = {
       "categoria": "Multas y sanciones"
     },
     {
-      "caso": "497778",
-      "fechaIngreso": "2026-11-12",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Cédula de extranjería"
-    },
-    {
-      "caso": "496616",
-      "fechaIngreso": "2026-11-11",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "CMM"
-    },
-    {
-      "caso": "496570",
-      "fechaIngreso": "2026-11-11",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia4",
-      "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "496526",
-      "fechaIngreso": "2026-11-11",
-      "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia4",
-      "categoria": "Multas y sanciones"
-    },
-    {
       "caso": "494150",
       "fechaIngreso": "2026-11-10",
       "grupo": "Regional Antioquia",
@@ -16344,13 +16493,6 @@ window.PQRSDF_DATA = {
       "categoria": "Trámite y Servicios"
     },
     {
-      "caso": "492385",
-      "fechaIngreso": "2026-11-09",
-      "grupo": "Regional Occidente",
-      "responsable": "enlaceservicio.occidente",
-      "categoria": "Multas y sanciones"
-    },
-    {
       "caso": "491319",
       "fechaIngreso": "2026-11-08",
       "grupo": "Regional Antioquia",
@@ -16363,13 +16505,6 @@ window.PQRSDF_DATA = {
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones"
-    },
-    {
-      "caso": "487072",
-      "fechaIngreso": "2026-11-06",
-      "grupo": "Regional Orinoquía",
-      "responsable": "enlaceservicio.orinoquia",
-      "categoria": "PPT"
     },
     {
       "caso": "487003",
@@ -16387,6 +16522,3566 @@ window.PQRSDF_DATA = {
     }
   ],
   "detail": [
+    {
+      "caso": "550882",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "550881",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "550880",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "550879",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "549884",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "549883",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549882",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549881",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549880",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549879",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "549878",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549877",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549876",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
+      "servicio": "Anónimo/Denuncia"
+    },
+    {
+      "caso": "549872",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
+      "servicio": "Anónimo/Denuncia"
+    },
+    {
+      "caso": "549871",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549870",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549868",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549866",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "549865",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549864",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549863",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549862",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549861",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549860",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "549859",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549858",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549857",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Queja"
+    },
+    {
+      "caso": "549856",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "549855",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549854",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549853",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549852",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549851",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549850",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549849",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "549848",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "549847",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549846",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Anónimo/Solicitud de Información Pública"
+    },
+    {
+      "caso": "549845",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Anónimo/Petición"
+    },
+    {
+      "caso": "549844",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "549843",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549842",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549841",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549840",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549839",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549838",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549837",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "549836",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "549835",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549833",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549832",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "549831",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549830",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549829",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549828",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "549827",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549826",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549825",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549824",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549823",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549822",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "549821",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "549820",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Derecho de petición de Interés general"
+    },
+    {
+      "caso": "549819",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "549818",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "549817",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549816",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549814",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "549811",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de Permanencia",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "549810",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Petición"
+    },
+    {
+      "caso": "549809",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "549808",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549807",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549806",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "549805",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "549804",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549803",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "549802",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549801",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549800",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Petición"
+    },
+    {
+      "caso": "549799",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "549798",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "549795",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "549794",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Anónimo/Solicitud de Información Pública"
+    },
+    {
+      "caso": "549793",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-08",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Consulta tratamiento de datos"
+    },
+    {
+      "caso": "549792",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
+      "servicio": "Anónimo/Denuncia"
+    },
+    {
+      "caso": "549791",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "549790",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Petición"
+    },
+    {
+      "caso": "549789",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "549788",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "549787",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "549786",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "549785",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548786",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548785",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548784",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548783",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548782",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548781",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548780",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Consulta tratamiento de datos"
+    },
+    {
+      "caso": "548778",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548777",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "548776",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548775",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Queja"
+    },
+    {
+      "caso": "548774",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548773",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548772",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Anónimo/Petición"
+    },
+    {
+      "caso": "548771",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548770",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548769",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548768",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Queja"
+    },
+    {
+      "caso": "548767",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548766",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548765",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548764",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548763",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548762",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548761",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548759",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Oficina Comunicaciones",
+      "responsable": "enlaceservicio.comunicaciones",
+      "categoria": "Base de datos",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "548757",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548756",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548755",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548754",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548752",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548751",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548750",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548749",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548747",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548745",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548744",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548743",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548741",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
+      "servicio": "Denuncia"
+    },
+    {
+      "caso": "548740",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548739",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548735",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548734",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548733",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548732",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548731",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548730",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548729",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548728",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548726",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548725",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548723",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548722",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548721",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548720",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548719",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548717",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548716",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548714",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548713",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548712",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548711",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Reclamo tratamiento de datos"
+    },
+    {
+      "caso": "548710",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
+      "servicio": "Denuncia"
+    },
+    {
+      "caso": "548706",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Denuncia"
+    },
+    {
+      "caso": "548705",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Anónimo/Solicitud de Información Pública"
+    },
+    {
+      "caso": "548704",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548703",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548702",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548701",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548700",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548699",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548698",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548696",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548695",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "548694",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548693",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Anónimo/Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548691",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548690",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "548689",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548688",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548687",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548686",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548684",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "548683",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548682",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PEP-Tutor",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548681",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548679",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548678",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548677",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548676",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548675",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "548674",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548673",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "548672",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548670",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548669",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Consulta tratamiento de datos"
+    },
+    {
+      "caso": "548668",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548667",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548666",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548665",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "548664",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548663",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548662",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548661",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Queja"
+    },
+    {
+      "caso": "548660",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PEP-Tutor",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "548659",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548658",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548657",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548656",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548655",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548654",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548653",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548652",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548651",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548650",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548649",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548648",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548647",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548645",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548644",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548643",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548642",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548640",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548639",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548638",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548637",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548636",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548635",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548634",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548633",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548632",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548631",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "548630",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548629",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548628",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548627",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548625",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición entre autoridades"
+    },
+    {
+      "caso": "548623",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Consulta tratamiento de datos"
+    },
+    {
+      "caso": "548622",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548621",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548620",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548619",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548617",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548616",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548615",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548614",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548613",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Anónimo/Reclamo"
+    },
+    {
+      "caso": "548610",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548609",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548606",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548605",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548603",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548602",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548601",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548600",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "548599",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548598",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548597",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548595",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548594",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548593",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548591",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548590",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548589",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548588",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Queja"
+    },
+    {
+      "caso": "548587",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548586",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548584",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "548583",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548582",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Anónimo/Petición"
+    },
+    {
+      "caso": "548581",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548580",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548579",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548578",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548577",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PEP-Tutor",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "548576",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548575",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548574",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Consulta tratamiento de datos"
+    },
+    {
+      "caso": "548573",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548572",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548571",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548570",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548569",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
+      "servicio": "Denuncia"
+    },
+    {
+      "caso": "548568",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548567",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548566",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548565",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548564",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548563",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548562",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548561",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "548560",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548559",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548557",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548555",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548554",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548553",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548551",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548549",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548548",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548546",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548545",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548544",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548541",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Denuncia",
+      "servicio": "Denuncia"
+    },
+    {
+      "caso": "548539",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548538",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548537",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548535",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548534",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548533",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "548532",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548531",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "548530",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548529",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548528",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548526",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548524",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de Permanencia",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548523",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548522",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548521",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "548520",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548519",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548518",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548517",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548516",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548515",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548514",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salvoconducto",
+      "servicio": "Anónimo/Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548513",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548512",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548511",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548510",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548509",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Queja"
+    },
+    {
+      "caso": "548508",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Informacion Migración",
+      "servicio": "Solicitud de Información Pública"
+    },
+    {
+      "caso": "548507",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Base de datos",
+      "servicio": "Anónimo/Consulta tratamiento de datos"
+    },
+    {
+      "caso": "548506",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548505",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548504",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548503",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548501",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548500",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548499",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548498",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548497",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548496",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "ingreso /Salidas",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548495",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Derecho de petición de Interés general"
+    },
+    {
+      "caso": "548494",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548492",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548491",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "SIRE",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548490",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de consulta"
+    },
+    {
+      "caso": "548489",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Citas",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548488",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Prórroga de permanencia",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548487",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548486",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Reclamo"
+    },
+    {
+      "caso": "548485",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548484",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548483",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548482",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "PPT",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548481",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Queja"
+    },
+    {
+      "caso": "548480",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "548479",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Salidas/ingreso al  pais",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548478",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Menores de edad",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "548473",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "CMM",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "548472",
+      "estado": "Registrada",
+      "fechaIngreso": "2026-12-07",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Anónimo/Petición"
+    },
     {
       "caso": "547474",
       "estado": "Registrada",
@@ -18303,7 +21998,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
@@ -18313,7 +22008,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Multas y sanciones",
       "servicio": "Reclamo"
     },
@@ -18323,7 +22018,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "PPT",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
@@ -18333,7 +22028,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "CMM",
       "servicio": "Petición"
     },
@@ -18343,147 +22038,147 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
     {
       "caso": "541231",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Menores de edad",
       "servicio": "Petición"
     },
     {
       "caso": "541230",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541228",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Citas",
       "servicio": "Petición"
     },
     {
       "caso": "541227",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Petición entre autoridades"
     },
     {
       "caso": "541221",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Oriente",
+      "responsable": "enlaceservicio.oriente",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541217",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541216",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Informacion Migración",
       "servicio": "Solicitud de Información Pública"
     },
     {
       "caso": "541215",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "541213",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Prórroga de permanencia",
       "servicio": "Reclamo"
     },
     {
       "caso": "541211",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Citas",
       "servicio": "Petición"
     },
     {
       "caso": "541210",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541208",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "PPT",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541207",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos",
-      "servicio": "Anónimo/Consulta tratamiento de datos"
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "Prórroga de permanencia",
+      "servicio": "Petición"
     },
     {
       "caso": "541206",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -18493,77 +22188,77 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Citas",
       "servicio": "Reclamo"
     },
     {
       "caso": "541204",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Menores de edad",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Salidas/ingreso al  pais",
       "servicio": "Anónimo/Petición"
     },
     {
       "caso": "541203",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "541202",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "541201",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541200",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "541199",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "PPT",
       "servicio": "Reclamo"
     },
     {
       "caso": "541198",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de consulta"
     },
@@ -18579,311 +22274,311 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541196",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Queja"
     },
     {
       "caso": "541195",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541194",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541192",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Menores de edad",
       "servicio": "Anónimo/Petición"
     },
     {
       "caso": "541191",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541190",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "541189",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541188",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "541187",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Salvoconducto",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541186",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "541185",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541184",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Trámite y Servicios",
       "servicio": "Queja"
     },
     {
       "caso": "541183",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541182",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541181",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Base de datos",
       "servicio": "Consulta tratamiento de datos"
     },
     {
       "caso": "541180",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Talento Humano",
+      "responsable": "enlaceservicio.subtalentohumano",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "541179",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541178",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Extranjeria",
+      "responsable": "enlaceservicio.subextranjeria2",
       "categoria": "Base de datos",
       "servicio": "Consulta tratamiento de datos"
     },
     {
       "caso": "541177",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Base de datos",
       "servicio": "Consulta tratamiento de datos"
     },
     {
       "caso": "541176",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "541175",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición entre autoridades"
     },
     {
       "caso": "541174",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Talento Humano",
+      "responsable": "enlaceservicio.subtalentohumano",
       "categoria": "CMM",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541172",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541171",
-      "estado": "Registrada",
+      "estado": "Trasladada a otra entidad",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
     {
       "caso": "541170",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Menores de edad",
       "servicio": "Petición"
     },
     {
       "caso": "541169",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Prórroga de permanencia",
       "servicio": "Reclamo"
     },
     {
       "caso": "541168",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "541167",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "541166",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "541165",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Nariño",
+      "responsable": "enlaceservicio.narino",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "541164",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Petición"
     },
@@ -18899,9 +22594,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541162",
-      "estado": "Registrada",
+      "estado": "Trasladada a otra entidad",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
       "responsable": "Administrador PQRSDF Aranda",
       "categoria": "Trámite y Servicios",
@@ -18909,181 +22604,181 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541161",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "541160",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541159",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Salidas/ingreso al  pais",
       "servicio": "Petición"
     },
     {
       "caso": "541158",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541157",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés general"
     },
     {
       "caso": "541156",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
     {
       "caso": "541155",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541154",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "541153",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541152",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "541151",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
     {
       "caso": "541150",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541149",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "541148",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Informacion Migración",
       "servicio": "Solicitud de Información Pública"
     },
     {
       "caso": "541147",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541146",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "541145",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
     {
       "caso": "541144",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Multas y sanciones",
       "servicio": "Anónimo/Petición"
     },
@@ -19093,77 +22788,77 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541142",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541140",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
     {
       "caso": "541139",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Base de datos",
       "servicio": "Consulta tratamiento de datos"
     },
     {
       "caso": "541138",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "541136",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541135",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541134",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Salvoconducto",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -19179,41 +22874,41 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541131",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "541129",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Citas",
       "servicio": "Anónimo/Petición"
     },
     {
       "caso": "541128",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "541127",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -19229,311 +22924,311 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541124",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Informacion Migración",
       "servicio": "Solicitud de Información Pública"
     },
     {
       "caso": "541123",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "541122",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Denuncia"
     },
     {
       "caso": "541121",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Salvoconducto",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541120",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Petición"
     },
     {
       "caso": "541119",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
     {
       "caso": "541118",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "541117",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "PPT",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541116",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Informacion Migración",
       "servicio": "Anónimo/Solicitud de Información Pública"
     },
     {
       "caso": "541115",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541114",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "541113",
-      "estado": "Registrada",
+      "estado": "Trasladada a otra entidad",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "541112",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Sin categoría",
       "servicio": "Anónimo/Petición"
     },
     {
       "caso": "541111",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "541110",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
     {
       "caso": "541108",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "541107",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Oriente",
+      "responsable": "enlaceservicio.oriente",
       "categoria": "PPT",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "541106",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Multas y sanciones",
       "servicio": "Reclamo"
     },
     {
       "caso": "541104",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Talento Humano",
+      "responsable": "enlaceservicio.subtalentohumano",
       "categoria": "Informacion Migración",
       "servicio": "Solicitud de Información Pública"
     },
     {
       "caso": "541103",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "541102",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "CMM",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541101",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "PPT",
       "servicio": "Reclamo"
     },
     {
       "caso": "541100",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541099",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "541098",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Citas",
       "servicio": "Reclamo"
     },
     {
       "caso": "541097",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "541096",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541095",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "541094",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Orinoquía",
+      "responsable": "enlaceservicio.orinoquia",
       "categoria": "PPT",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "541093",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Menores de edad",
       "servicio": "Petición"
     },
     {
       "caso": "541092",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
@@ -19549,151 +23244,151 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541088",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "CMM",
       "servicio": "Anónimo/Petición"
     },
     {
       "caso": "541087",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Salidas/ingreso al  pais",
       "servicio": "Petición"
     },
     {
       "caso": "541086",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Oriente",
+      "responsable": "enlaceservicio.oriente",
       "categoria": "CMM",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541085",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "541084",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541083",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio2",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "541082",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "ingreso /Salidas",
+      "responsable": "Agente Sonia Gerena",
+      "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "541081",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541079",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "541078",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Prórroga de permanencia",
       "servicio": "Reclamo"
     },
     {
       "caso": "541077",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "541076",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "541075",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
     {
       "caso": "541074",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Salvoconducto",
       "servicio": "Petición"
     },
     {
       "caso": "541073",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés general"
     },
@@ -19709,62 +23404,62 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541071",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Base de datos",
       "servicio": "Anónimo/Reclamo tratamiento de datos"
     },
     {
       "caso": "541070",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541067",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés general"
     },
     {
       "caso": "541063",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
     {
       "caso": "541058",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "Trámite y Servicios",
       "servicio": "Queja"
     },
     {
       "caso": "541057",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM",
+      "responsable": "Agente Sonia Gerena",
+      "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
@@ -19779,91 +23474,91 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541054",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541053",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "541052",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541051",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
     {
       "caso": "541050",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541049",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "541048",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
     {
       "caso": "541047",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Salvoconducto",
       "servicio": "Reclamo"
     },
     {
       "caso": "541046",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
@@ -19879,39 +23574,39 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541042",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541041",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "541040",
-      "estado": "Registrada",
+      "estado": "Trasladada a otra entidad",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais",
+      "responsable": "Agente Sonia Gerena",
+      "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "541038",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
       "responsable": "Administrador PQRSDF Aranda",
       "categoria": "Informacion Migración",
@@ -19929,661 +23624,651 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "541035",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541033",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541032",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Reclamo"
     },
     {
       "caso": "541031",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "CMM",
       "servicio": "Anónimo/Reclamo"
     },
     {
       "caso": "541030",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "CMM",
       "servicio": "Anónimo/Reclamo"
     },
     {
       "caso": "541029",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-04",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés general"
     },
     {
       "caso": "541026",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "PPT",
       "servicio": "Reclamo"
     },
     {
       "caso": "541025",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "541024",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-04",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541023",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "541022",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Anónimo/Denuncia"
     },
     {
       "caso": "541021",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Oriente",
+      "responsable": "enlaceservicio.oriente",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "541020",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541019",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "541018",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
       "categoria": "Trámite y Servicios",
       "servicio": "Queja"
     },
     {
       "caso": "541017",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración",
-      "servicio": "Solicitud de Información Pública"
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Salidas/ingreso al  pais",
+      "servicio": "Petición"
     },
     {
       "caso": "541016",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés general"
     },
     {
       "caso": "541015",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541014",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
+      "categoria": "PPT",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "541013",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración",
-      "servicio": "Solicitud de Información Pública"
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Salidas/ingreso al  pais",
+      "servicio": "Petición"
     },
     {
       "caso": "541012",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Salidas/ingreso al  pais",
       "servicio": "Reclamo"
     },
     {
       "caso": "541011",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "541010",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Base de datos",
       "servicio": "Consulta tratamiento de datos"
     },
     {
       "caso": "541009",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico",
       "categoria": "Multas y sanciones",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "541008",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Base de datos",
       "servicio": "Consulta tratamiento de datos"
     },
     {
       "caso": "541007",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "541006",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "541005",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "PPT",
       "servicio": "Reclamo"
     },
     {
       "caso": "541004",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Base de datos",
       "servicio": "Anónimo/Consulta tratamiento de datos"
     },
     {
       "caso": "540009",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "PEP-Tutor",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "540008",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "540007",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Extranjeria",
+      "responsable": "enlaceservicio.subextranjeria2",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "540006",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "540005",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "540004",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT",
+      "responsable": "Agente Daniel Ibañez",
+      "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "540003",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM",
+      "diasHabiles": 0,
+      "grupo": "Subdireccion Verificaciones",
+      "responsable": "enlaceservicio.subverificaciones",
+      "categoria": "Multas y sanciones",
       "servicio": "Anónimo/Petición"
     },
     {
       "caso": "540002",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Salvoconducto",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "540001",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "540000",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Base de datos",
       "servicio": "Consulta tratamiento de datos"
     },
     {
       "caso": "539999",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés general"
     },
     {
-      "caso": "539998",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Anónimo/Derecho de petición de consulta"
-    },
-    {
       "caso": "539997",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539996",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "539995",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "diasHabiles": 0,
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "539992",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés general"
     },
     {
       "caso": "539991",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
     {
       "caso": "539990",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "539989",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539988",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés general"
     },
     {
       "caso": "539987",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "539986",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Queja"
     },
     {
       "caso": "539985",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Informacion Migración",
+      "responsable": "Agente Daniel Ibañez",
+      "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "539984",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Daniel Ibañez",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539983",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Extranjeria",
+      "responsable": "enlaceservicio.subextranjeria2",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés general"
     },
     {
       "caso": "539982",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "539981",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Daniel Ibañez",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "539980",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 2,
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "539979",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "539977",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 2,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "PPT",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "539976",
+      "estado": "Incompleta",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "PPT",
+      "servicio": "Anónimo/Petición"
+    },
+    {
+      "caso": "539975",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Administrador PQRSDF Aranda",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Reclamo"
+    },
+    {
+      "caso": "539973",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 2,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "539972",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
       "responsable": "Administrador PQRSDF Aranda",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
-      "caso": "539981",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería",
-      "servicio": "Anónimo/Derecho de petición de Interés particular"
-    },
-    {
-      "caso": "539980",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería",
-      "servicio": "Derecho de petición de Interés particular"
-    },
-    {
-      "caso": "539979",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería",
-      "servicio": "Derecho de petición de Interés particular"
-    },
-    {
-      "caso": "539977",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT",
-      "servicio": "Derecho de petición de Interés particular"
-    },
-    {
-      "caso": "539976",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "PPT",
-      "servicio": "Anónimo/Petición"
-    },
-    {
-      "caso": "539975",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Anónimo/Queja"
-    },
-    {
-      "caso": "539973",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Queja"
-    },
-    {
-      "caso": "539972",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Anónimo/Queja"
-    },
-    {
       "caso": "539971",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "539970",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539968",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "CMM",
       "servicio": "Anónimo/Petición"
     },
@@ -20599,71 +24284,71 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539966",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
       "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos",
-      "servicio": "Consulta tratamiento de datos"
+      "categoria": "Multas y sanciones",
+      "servicio": "Petición"
     },
     {
       "caso": "539965",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Nariño",
+      "responsable": "enlaceservicio.narino",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
     {
       "caso": "539964",
-      "estado": "Registrada",
+      "estado": "Trasladada a otra entidad",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "539962",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539961",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "539960",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
       "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos",
-      "servicio": "Consulta tratamiento de datos"
+      "categoria": "CMM",
+      "servicio": "Petición"
     },
     {
       "caso": "539958",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Salidas/ingreso al  pais",
       "servicio": "Petición"
     },
@@ -20679,21 +24364,21 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539956",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539955",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Verificaciones",
+      "responsable": "enlaceservicio.subverificaciones",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
@@ -20709,11 +24394,11 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539953",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "PPT",
       "servicio": "Petición"
     },
@@ -20729,171 +24414,171 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539951",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Orinoquía",
+      "responsable": "enlaceservicio.orinoquia",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
     {
       "caso": "539950",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539949",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés general"
     },
     {
       "caso": "539948",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios",
+      "diasHabiles": 0,
+      "grupo": "Regional Orinoquía",
+      "responsable": "enlaceservicio.orinoquia",
+      "categoria": "PPT",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539947",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "539945",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Menores de edad",
       "servicio": "Petición"
     },
     {
       "caso": "539944",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "Salvoconducto",
       "servicio": "Petición"
     },
     {
       "caso": "539943",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Salvoconducto",
       "servicio": "Petición"
     },
     {
       "caso": "539942",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Anónimo/Denuncia"
     },
     {
       "caso": "539941",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "539940",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Salidas/ingreso al  pais",
       "servicio": "Petición"
     },
     {
       "caso": "539939",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "539938",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "539937",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Menores de edad",
       "servicio": "Petición"
     },
     {
       "caso": "539936",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Informacion Migración",
       "servicio": "Solicitud de Información Pública"
     },
     {
       "caso": "539935",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "539934",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -20909,62 +24594,62 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539931",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "PPT",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "539929",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "539927",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
       "caso": "539926",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
     {
       "caso": "539925",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "diasHabiles": 0,
+      "grupo": "Regional Orinoquía",
+      "responsable": "enlaceservicio.orinoquia",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "539923",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
@@ -20979,72 +24664,72 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539919",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Anónimo/Denuncia"
     },
     {
       "caso": "539918",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "539917",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
     {
       "caso": "539915",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539914",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Salidas/ingreso al  pais",
       "servicio": "Petición"
     },
     {
       "caso": "539913",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "PPT",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
     {
       "caso": "539912",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salidas/ingreso al  pais",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
     {
@@ -21059,341 +24744,341 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539909",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Salidas/ingreso al  pais",
       "servicio": "Petición"
     },
     {
       "caso": "539908",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Base de datos",
       "servicio": "Reclamo tratamiento de datos"
     },
     {
       "caso": "539907",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "539906",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539904",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
     {
       "caso": "539903",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "539902",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539901",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia2",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "539900",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
     {
       "caso": "539899",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "539897",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "539896",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "539895",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539894",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "SIRE",
       "servicio": "Reclamo"
     },
     {
       "caso": "539893",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Base de datos",
       "servicio": "Anónimo/Consulta tratamiento de datos"
     },
     {
       "caso": "539892",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
     {
       "caso": "539890",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
     {
       "caso": "539887",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Reclamo"
     },
     {
       "caso": "539886",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "CMM",
       "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "539885",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "539883",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Mayerly Medina",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Denuncia"
     },
     {
       "caso": "539878",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Anónimo/Denuncia"
     },
     {
       "caso": "539877",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Anónimo/Denuncia"
     },
     {
       "caso": "539876",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539875",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "539874",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "CMM",
       "servicio": "Petición"
     },
     {
       "caso": "539873",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Nariño",
+      "responsable": "enlaceservicio.narino",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539872",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "PPT",
       "servicio": "Anónimo/Reclamo"
     },
     {
       "caso": "539871",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "539870",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Denuncia"
     },
     {
       "caso": "539869",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Administrativa Y Financiera",
+      "responsable": "enlaceservicio.adminfinanciera",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "539868",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Denuncia"
     },
     {
       "caso": "539867",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
     {
       "caso": "539866",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "PPT",
       "servicio": "Petición"
     },
@@ -21409,41 +25094,41 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539863",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Salvoconducto",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
     {
       "caso": "539862",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "CMM",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539861",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
     {
       "caso": "539860",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Salvoconducto",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -21459,51 +25144,51 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539858",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539857",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Prórroga de permanencia",
       "servicio": "Reclamo"
     },
     {
       "caso": "539853",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Leidy Salazar",
       "categoria": "Base de datos",
       "servicio": "Consulta tratamiento de datos"
     },
     {
       "caso": "539852",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "diasHabiles": 0,
+      "grupo": "Regional Orinoquía",
+      "responsable": "enlaceservicio.orinoquia",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539851",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -21519,71 +25204,71 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539849",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "diasHabiles": 0,
+      "grupo": "Regional Nariño",
+      "responsable": "enlaceservicio.narino",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
     {
       "caso": "539848",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "CMM",
       "servicio": "Anónimo/Derecho de petición de Interés general"
     },
     {
       "caso": "539847",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539846",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "539845",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Derechos Humanos",
+      "responsable": "enlaceservicio.derechos",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
       "caso": "539844",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "539843",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "CMM",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -21599,11 +25284,11 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539841",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
@@ -21619,51 +25304,51 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539839",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "PPT",
       "servicio": "Petición"
     },
     {
       "caso": "539838",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Salidas/ingreso al  pais",
       "servicio": "Petición"
     },
     {
       "caso": "539837",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
     {
       "caso": "539836",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio3",
       "categoria": "ingreso /Salidas",
       "servicio": "Petición"
     },
     {
       "caso": "539835",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "PPT",
       "servicio": "Petición"
     },
@@ -21679,41 +25364,41 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539833",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
     {
       "caso": "539832",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Prórroga de Permanencia",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
     {
       "caso": "539831",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Derecho de petición de Interés particular"
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia4",
+      "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
+      "servicio": "Denuncia"
     },
     {
       "caso": "539830",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Sonia Gerena",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
@@ -21729,21 +25414,21 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539828",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "539827",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -21799,9 +25484,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539821",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Subdireccion Verificaciones",
       "responsable": "enlaceservicio.subverificaciones",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
@@ -21863,7 +25548,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -21889,191 +25574,191 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539811",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "Salvoconducto",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539810",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos",
-      "servicio": "Consulta tratamiento de datos"
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
+      "categoria": "Menores de edad",
+      "servicio": "Petición"
     },
     {
       "caso": "539809",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "539806",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Atlántico",
+      "responsable": "enlaceservicio.atlantico",
       "categoria": "Base de datos",
       "servicio": "Anónimo/Consulta tratamiento de datos"
     },
     {
       "caso": "539805",
-      "estado": "Registrada",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
     {
       "caso": "539804",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
     {
       "caso": "539803",
-      "estado": "Registrada",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Citas",
       "servicio": "Petición"
     },
     {
       "caso": "539802",
-      "estado": "Registrada",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Citas",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "539801",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "539800",
+      "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
+      "grupo": "Regional Nariño",
+      "responsable": "enlaceservicio.narino",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "539799",
+      "estado": "Incompleta",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Salvoconducto",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "539798",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "539795",
+      "estado": "Incompleta",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "CMM",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "539794",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 2,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina8",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Reclamo"
+    },
+    {
+      "caso": "539793",
+      "estado": "Incompleta",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Diana Orjuela",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Anónimo/Derecho de petición de consulta"
+    },
+    {
+      "caso": "539792",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
+      "grupo": "Regional Orinoquía",
+      "responsable": "enlaceservicio.orinoquia",
+      "categoria": "Multas y sanciones",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "539789",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 2,
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
+      "categoria": "CMM",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "539787",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-12-03",
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
       "responsable": "Administrador PQRSDF Aranda",
       "categoria": "Citas",
       "servicio": "Reclamo"
     },
     {
-      "caso": "539801",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos",
-      "servicio": "Reclamo tratamiento de datos"
-    },
-    {
-      "caso": "539800",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Petición"
-    },
-    {
-      "caso": "539799",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Salvoconducto",
-      "servicio": "Petición"
-    },
-    {
-      "caso": "539798",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Derecho de petición de Interés particular"
-    },
-    {
-      "caso": "539795",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM",
-      "servicio": "Petición"
-    },
-    {
-      "caso": "539794",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Base de datos",
-      "servicio": "Reclamo tratamiento de datos"
-    },
-    {
-      "caso": "539793",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Cédula de extranjería",
-      "servicio": "Anónimo/Derecho de petición de consulta"
-    },
-    {
-      "caso": "539792",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "Multas y sanciones",
-      "servicio": "Derecho de petición de Interés particular"
-    },
-    {
-      "caso": "539789",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "CMM",
-      "servicio": "Derecho de petición de Interés particular"
-    },
-    {
-      "caso": "539787",
-      "estado": "Registrada",
-      "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
-      "categoria": "SIRE",
-      "servicio": "Petición"
-    },
-    {
       "caso": "539786",
-      "estado": "Registrada",
+      "estado": "Incompleta",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Administrador PQRSDF Aranda",
+      "responsable": "Agente Diana Orjuela",
       "categoria": "CMM",
       "servicio": "Anónimo/Petición"
     },
@@ -22173,7 +25858,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Anónimo/Denuncia"
     },
@@ -22203,7 +25888,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
@@ -22263,7 +25948,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina9",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Anónimo/Denuncia"
     },
@@ -22273,7 +25958,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés general"
     },
@@ -22283,7 +25968,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
@@ -22293,7 +25978,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
@@ -22323,7 +26008,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de Interés general"
     },
@@ -22333,7 +26018,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
@@ -22369,9 +26054,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539750",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Cédula de extranjería",
@@ -22383,7 +26068,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -22423,7 +26108,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Informacion Migración",
       "servicio": "Solicitud de Información Pública"
     },
@@ -22433,7 +26118,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Salvoconducto",
       "servicio": "Reclamo"
     },
@@ -22483,7 +26168,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
@@ -22493,7 +26178,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -22513,7 +26198,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
@@ -22569,9 +26254,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539724",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-03",
-      "diasHabiles": 2,
+      "diasHabiles": 0,
       "grupo": "Regional Nariño",
       "responsable": "enlaceservicio.narino",
       "categoria": "SIRE",
@@ -22722,8 +26407,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
@@ -22739,7 +26424,7 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "539705",
-      "estado": "Devuelta",
+      "estado": "Trasladada a otra entidad",
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
@@ -22843,7 +26528,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio3",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
@@ -22873,7 +26558,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Salidas/ingreso al  pais",
       "servicio": "Petición"
     },
@@ -22883,7 +26568,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
@@ -22943,7 +26628,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
@@ -22963,7 +26648,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Denuncia"
     },
@@ -23003,7 +26688,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23033,7 +26718,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina12",
       "categoria": "Prórroga de Permanencia",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23053,7 +26738,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina12",
       "categoria": "Prórroga de permanencia",
       "servicio": "Reclamo"
     },
@@ -23083,7 +26768,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
@@ -23153,7 +26838,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-03",
       "diasHabiles": 2,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23223,7 +26908,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "CMM",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23243,7 +26928,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Citas",
       "servicio": "Anónimo/Reclamo"
     },
@@ -23273,7 +26958,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Salvoconducto",
       "servicio": "Derecho de petición de Interés general"
     },
@@ -23283,7 +26968,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
@@ -23353,7 +27038,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Salvoconducto",
       "servicio": "Reclamo"
     },
@@ -23393,7 +27078,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Salvoconducto",
       "servicio": "Reclamo"
     },
@@ -23453,7 +27138,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23503,7 +27188,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de Permanencia",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
@@ -23513,7 +27198,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23553,7 +27238,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23573,7 +27258,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23603,7 +27288,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Petición"
     },
@@ -23623,7 +27308,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina9",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Reclamo"
     },
@@ -23639,9 +27324,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "538604",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-02",
-      "diasHabiles": 3,
+      "diasHabiles": 0,
       "grupo": "Regional Orinoquía",
       "responsable": "enlaceservicio.orinoquia",
       "categoria": "Salvoconducto",
@@ -23653,7 +27338,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio2",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de consulta"
     },
@@ -23693,7 +27378,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Denuncia"
     },
@@ -23713,7 +27398,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23743,7 +27428,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Petición"
     },
@@ -23753,7 +27438,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "CMM",
       "servicio": "Petición"
     },
@@ -23773,7 +27458,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Petición"
     },
@@ -23813,7 +27498,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
@@ -23823,7 +27508,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de consulta"
     },
@@ -23923,7 +27608,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -23943,7 +27628,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
@@ -23963,7 +27648,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Reclamo"
     },
@@ -23993,7 +27678,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "Citas",
       "servicio": "Reclamo"
     },
@@ -24003,7 +27688,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
@@ -24053,7 +27738,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
@@ -24103,7 +27788,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
@@ -24153,15 +27838,15 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
     {
       "caso": "538538",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-02",
-      "diasHabiles": 3,
+      "diasHabiles": 0,
       "grupo": "Subdireccion Control Migratorio",
       "responsable": "enlaceservicio.scontrolmigratorio2",
       "categoria": "Trámite y Servicios",
@@ -24193,7 +27878,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
@@ -24233,7 +27918,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -24273,7 +27958,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -24469,9 +28154,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "538503",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-02",
-      "diasHabiles": 3,
+      "diasHabiles": 0,
       "grupo": "Subdireccion Control Migratorio",
       "responsable": "enlaceservicio.scontrolmigratorio2",
       "categoria": "Menores de edad",
@@ -24493,7 +28178,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -24523,7 +28208,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Citas",
       "servicio": "Reclamo"
     },
@@ -24553,7 +28238,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
@@ -24562,8 +28247,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
@@ -24583,7 +28268,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Salvoconducto",
       "servicio": "Derecho de petición de Interés general"
     },
@@ -24609,9 +28294,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "538476",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-02",
-      "diasHabiles": 3,
+      "diasHabiles": 0,
       "grupo": "Regional Orinoquía",
       "responsable": "enlaceservicio.orinoquia",
       "categoria": "PPT",
@@ -24622,8 +28307,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Prórroga de permanencia",
       "servicio": "Reclamo"
     },
@@ -24633,7 +28318,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Multas y sanciones",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
@@ -24663,7 +28348,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
@@ -24682,8 +28367,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
@@ -24739,9 +28424,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "538454",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-02",
-      "diasHabiles": 3,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente2",
       "categoria": "PEP-Tutor",
@@ -24773,7 +28458,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "CMM",
       "servicio": "Petición"
     },
@@ -24843,7 +28528,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "CMM",
       "servicio": "Petición"
     },
@@ -24853,7 +28538,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Prórroga de permanencia",
       "servicio": "Reclamo"
     },
@@ -24873,7 +28558,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina10",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
@@ -24883,7 +28568,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -24953,7 +28638,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
@@ -25003,7 +28688,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
@@ -25119,7 +28804,7 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "538412",
-      "estado": "Devuelta",
+      "estado": "Trasladada a otra entidad",
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 0,
       "grupo": "Primer Nivel Regional Eje Cafetero",
@@ -25133,7 +28818,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -25263,7 +28948,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Salvoconducto",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
     },
@@ -25279,9 +28964,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "538395",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-02",
-      "diasHabiles": 3,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Cédula de extranjería",
@@ -25302,8 +28987,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "CMM",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
@@ -25333,7 +29018,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Petición"
     },
@@ -25352,8 +29037,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Salvoconducto",
       "servicio": "Reclamo"
     },
@@ -25373,7 +29058,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
@@ -25393,7 +29078,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "PPT",
       "servicio": "Petición"
     },
@@ -25403,7 +29088,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -25483,7 +29168,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -25593,7 +29278,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "PPT",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
@@ -25663,7 +29348,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Multas y sanciones",
       "servicio": "Petición"
     },
@@ -25673,7 +29358,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
@@ -25743,7 +29428,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Salvoconducto",
       "servicio": "Petición"
     },
@@ -25843,7 +29528,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia",
       "servicio": "Anónimo/Petición"
     },
@@ -25863,7 +29548,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de Permanencia",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -25873,7 +29558,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina3",
       "categoria": "Informacion Migración",
       "servicio": "Anónimo/Solicitud de Información Pública"
     },
@@ -25893,7 +29578,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia",
       "servicio": "Reclamo"
     },
@@ -25923,7 +29608,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -25973,7 +29658,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -26013,7 +29698,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina7",
       "categoria": "SIRE",
       "servicio": "Petición"
     },
@@ -26033,7 +29718,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -26093,7 +29778,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
       "servicio": "Reclamo"
     },
@@ -26113,7 +29798,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "CMM",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -26193,7 +29878,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "Citas",
       "servicio": "Anónimo/Petición"
     },
@@ -26203,7 +29888,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina4",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -26213,7 +29898,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-02",
       "diasHabiles": 3,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
@@ -26332,8 +30017,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-01",
       "diasHabiles": 4,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -26519,9 +30204,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "537245",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
+      "diasHabiles": 0,
       "grupo": "Subdireccion Control Migratorio",
       "responsable": "enlaceservicio.scontrolmigratorio3",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
@@ -26539,9 +30224,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "537243",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
+      "diasHabiles": 0,
       "grupo": "Subdireccion Control Migratorio",
       "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
@@ -26763,7 +30448,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-12-01",
       "diasHabiles": 4,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Prórroga de Permanencia",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -27009,9 +30694,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "537190",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
+      "diasHabiles": 0,
       "grupo": "Subdireccion Control Migratorio",
       "responsable": "enlaceservicio.scontrolmigratorio3",
       "categoria": "Trámite y Servicios",
@@ -27099,9 +30784,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "537179",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "CMM",
@@ -28059,9 +31744,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "537056",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "CMM",
@@ -28129,9 +31814,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "537048",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
+      "diasHabiles": 0,
       "grupo": "Regional La Guajira",
       "responsable": "enlaceservicio.laguajira",
       "categoria": "PPT",
@@ -28319,9 +32004,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "537026",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente2",
       "categoria": "SIRE",
@@ -28359,11 +32044,11 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "537022",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "diasHabiles": 0,
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio2",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
@@ -28372,8 +32057,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-01",
       "diasHabiles": 4,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio3",
       "categoria": "Prórroga de Permanencia",
       "servicio": "Derecho de petición de consulta"
     },
@@ -28772,16 +32457,16 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-01",
       "diasHabiles": 4,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Prórroga de Permanencia",
       "servicio": "Anónimo/Derecho de petición de consulta"
     },
     {
       "caso": "536966",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
+      "diasHabiles": 0,
       "grupo": "Subdireccion Extranjeria",
       "responsable": "enlaceservicio.subextranjeria",
       "categoria": "CMM",
@@ -28872,8 +32557,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-01",
       "diasHabiles": 4,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
@@ -29252,8 +32937,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-01",
       "diasHabiles": 4,
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio3",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -29309,9 +32994,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "536892",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-12-01",
-      "diasHabiles": 4,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente2",
       "categoria": "SIRE",
@@ -29322,8 +33007,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-12-01",
       "diasHabiles": 4,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Caribe",
+      "responsable": "enlaceservicio.caribe",
       "categoria": "Prórroga de Permanencia",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -29489,9 +33174,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "535876",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-30",
-      "diasHabiles": 5,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia2",
       "categoria": "PPT",
@@ -29599,9 +33284,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "535861",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-30",
-      "diasHabiles": 5,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia2",
       "categoria": "PPT",
@@ -29929,9 +33614,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "534843",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-30",
-      "diasHabiles": 5,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente2",
       "categoria": "PEP-Tutor",
@@ -30339,9 +34024,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "534788",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-30",
-      "diasHabiles": 5,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "CMM",
@@ -30402,8 +34087,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-11-30",
       "diasHabiles": 5,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "CMM",
       "servicio": "Petición"
     },
@@ -30702,8 +34387,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-11-30",
       "diasHabiles": 5,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "CMM",
       "servicio": "Reclamo"
     },
@@ -31109,11 +34794,11 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "534691",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-30",
-      "diasHabiles": 5,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "diasHabiles": 0,
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio2",
       "categoria": "Prórroga de permanencia",
       "servicio": "Petición"
     },
@@ -32072,8 +35757,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-11-30",
       "diasHabiles": 5,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina9",
+      "grupo": "Subdireccion Extranjeria",
+      "responsable": "enlaceservicio.subextranjeria2",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
@@ -33479,9 +37164,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "530395",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-28",
-      "diasHabiles": 6,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina9",
       "categoria": "Cédula de extranjería",
@@ -33522,8 +37207,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-11-28",
       "diasHabiles": 6,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
@@ -33559,9 +37244,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "530387",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-28",
-      "diasHabiles": 6,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia2",
       "categoria": "PPT",
@@ -33589,9 +37274,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "530384",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-28",
-      "diasHabiles": 6,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Menores de edad",
@@ -33772,8 +37457,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-11-27",
       "diasHabiles": 7,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de Permanencia",
       "servicio": "Derecho de petición de Interés general"
     },
@@ -34489,9 +38174,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "528288",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-27",
-      "diasHabiles": 7,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Salvoconducto",
@@ -34689,9 +38374,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "528263",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-27",
-      "diasHabiles": 7,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Prórroga de Permanencia",
@@ -34759,9 +38444,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "528255",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-27",
-      "diasHabiles": 7,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Prórroga de permanencia",
@@ -34829,9 +38514,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "528248",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-27",
-      "diasHabiles": 7,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "Trámite y Servicios",
@@ -35269,9 +38954,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "528197",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-27",
-      "diasHabiles": 7,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Cédula de extranjería",
@@ -35283,7 +38968,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-11-27",
       "diasHabiles": 7,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Petición"
     },
@@ -36089,11 +39774,11 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "527072",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-26",
-      "diasHabiles": 7,
-      "grupo": "Subdireccion Extranjeria",
-      "responsable": "enlaceservicio.subextranjeria",
+      "diasHabiles": 0,
+      "grupo": "Subdireccion Control Migratorio",
+      "responsable": "enlaceservicio.scontrolmigratorio3",
       "categoria": "Base de datos",
       "servicio": "Consulta tratamiento de datos"
     },
@@ -36739,9 +40424,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "525988",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-26",
-      "diasHabiles": 7,
+      "diasHabiles": 0,
       "grupo": "Subdireccion Verificaciones",
       "responsable": "enlaceservicio.subverificaciones",
       "categoria": "SIRE",
@@ -37409,9 +41094,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "525903",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-26",
-      "diasHabiles": 7,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Cédula de extranjería",
@@ -38509,9 +42194,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "525764",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-26",
-      "diasHabiles": 7,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia2",
       "categoria": "PPT",
@@ -39413,7 +43098,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-11-25",
       "diasHabiles": 8,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia3",
       "categoria": "CMM",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -39688,22 +43373,22 @@ window.PQRSDF_DATA = {
       "servicio": "Queja"
     },
     {
-      "caso": "523629",
-      "estado": "Asignación a enlance competente",
-      "fechaIngreso": "2026-11-25",
-      "diasHabiles": 8,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
-      "categoria": "Cédula de extranjería",
-      "servicio": "Derecho de petición de Interés particular"
-    },
-    {
       "caso": "523630",
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-11-25",
       "diasHabiles": 8,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
+      "categoria": "Cédula de extranjería",
+      "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "523629",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-11-25",
+      "diasHabiles": 8,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -40452,8 +44137,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-11-25",
       "diasHabiles": 8,
-      "grupo": "Subdireccion Control Migratorio",
-      "responsable": "enlaceservicio.scontrolmigratorio2",
+      "grupo": "Regional El Dorado",
+      "responsable": "enlaceservicio.eldorado",
       "categoria": "Multas y sanciones",
       "servicio": "Derecho de petición de Interés particular"
     },
@@ -40489,9 +44174,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "523531",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-25",
-      "diasHabiles": 8,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Multas y sanciones",
@@ -41899,9 +45584,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "523352",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-25",
-      "diasHabiles": 8,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Multas y sanciones",
@@ -41909,9 +45594,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "523351",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-25",
-      "diasHabiles": 8,
+      "diasHabiles": 0,
       "grupo": "Regional La Guajira",
       "responsable": "enlaceservicio.laguajira",
       "categoria": "PPT",
@@ -42029,9 +45714,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "523332",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-25",
-      "diasHabiles": 8,
+      "diasHabiles": 0,
       "grupo": "Regional Eje Cafetero",
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Cédula de extranjería",
@@ -43519,9 +47204,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "521149",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-24",
-      "diasHabiles": 9,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia2",
       "categoria": "PPT",
@@ -44599,9 +48284,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "521000",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-24",
-      "diasHabiles": 9,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios",
@@ -44809,9 +48494,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "520977",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-24",
-      "diasHabiles": 9,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios",
@@ -44959,9 +48644,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "520957",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-24",
-      "diasHabiles": 9,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Multas y sanciones",
@@ -45079,9 +48764,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "520941",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-24",
-      "diasHabiles": 9,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia2",
       "categoria": "PPT",
@@ -45209,9 +48894,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "520923",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-24",
-      "diasHabiles": 9,
+      "diasHabiles": 0,
       "grupo": "Subdireccion Control Migratorio",
       "responsable": "enlaceservicio.scontrolmigratorio",
       "categoria": "Menores de edad",
@@ -45299,9 +48984,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "520914",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-24",
-      "diasHabiles": 9,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Citas",
@@ -45489,9 +49174,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "520886",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-24",
-      "diasHabiles": 9,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Citas",
@@ -45589,9 +49274,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "519872",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-24",
-      "diasHabiles": 9,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Citas",
@@ -45633,7 +49318,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-11-23",
       "diasHabiles": 10,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia2",
+      "responsable": "enlaceservicio.antioquia4",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés general"
     },
@@ -46499,9 +50184,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "518775",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-23",
-      "diasHabiles": 10,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE",
@@ -46819,9 +50504,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "518738",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-23",
-      "diasHabiles": 10,
+      "diasHabiles": 0,
       "grupo": "Oficina Asesora De Planeacion",
       "responsable": "enlaceservicio.planeacion",
       "categoria": "Base de datos",
@@ -47709,9 +51394,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "518619",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-23",
-      "diasHabiles": 10,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia2",
       "categoria": "PPT",
@@ -47839,9 +51524,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "518599",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-23",
-      "diasHabiles": 10,
+      "diasHabiles": 0,
       "grupo": "Regional Atlántico",
       "responsable": "enlaceservicio.atlantico3",
       "categoria": "PPT",
@@ -49299,9 +52984,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "516398",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-22",
-      "diasHabiles": 11,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Trámite y Servicios",
@@ -49383,7 +53068,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-11-22",
       "diasHabiles": 11,
       "grupo": "Regional Antioquia",
-      "responsable": "enlaceservicio.antioquia",
+      "responsable": "enlaceservicio.antioquia2",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de consulta"
     },
@@ -50039,9 +53724,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "514313",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-20",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia2",
       "categoria": "PPT",
@@ -50063,7 +53748,7 @@ window.PQRSDF_DATA = {
       "fechaIngreso": "2026-11-20",
       "diasHabiles": 12,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina",
+      "responsable": "enlaceservicio.andina12",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Anónimo/Denuncia"
     },
@@ -51929,9 +55614,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "513098",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-20",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Trámite y Servicios",
@@ -52762,8 +56447,8 @@ window.PQRSDF_DATA = {
       "estado": "Asignación a enlance competente",
       "fechaIngreso": "2026-11-20",
       "diasHabiles": 12,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
+      "grupo": "Regional Eje Cafetero",
+      "responsable": "enlaceservicio.ejecafetero",
       "categoria": "SIRE",
       "servicio": "Derecho de petición de Interés general"
     },
@@ -52949,9 +56634,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "511966",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Salidas/ingreso al  pais",
@@ -53029,9 +56714,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "511957",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia",
@@ -53189,9 +56874,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510948",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Oficina Tecnologia De La Información",
       "responsable": "enlaceservicio.otin",
       "categoria": "CMM",
@@ -53209,9 +56894,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510946",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Salidas/ingreso al  pais",
@@ -53289,9 +56974,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510937",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Multas y sanciones",
@@ -53299,9 +56984,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510936",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "ingreso /Salidas",
@@ -53329,9 +57014,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510933",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
@@ -53359,9 +57044,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510929",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Atlántico",
       "responsable": "enlaceservicio.atlantico3",
       "categoria": "Trámite y Servicios",
@@ -53409,9 +57094,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510922",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia",
@@ -53509,9 +57194,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510910",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de Permanencia",
@@ -53579,9 +57264,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510903",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de Permanencia",
@@ -53859,9 +57544,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510869",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "CMM",
@@ -54459,9 +58144,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510781",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Prórroga de permanencia",
@@ -54529,9 +58214,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510769",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "PPT",
@@ -54849,9 +58534,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510734",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Multas y sanciones",
@@ -54879,9 +58564,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510731",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Base de datos",
@@ -54909,9 +58594,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510728",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
@@ -55108,16 +58793,6 @@ window.PQRSDF_DATA = {
       "servicio": "Petición"
     },
     {
-      "caso": "510706",
-      "estado": "Asignación a enlance competente",
-      "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina3",
-      "categoria": "SIRE",
-      "servicio": "Petición"
-    },
-    {
       "caso": "510705",
       "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
@@ -55126,6 +58801,16 @@ window.PQRSDF_DATA = {
       "responsable": "Agente Sonia Gerena",
       "categoria": "CMM",
       "servicio": "Reclamo"
+    },
+    {
+      "caso": "510706",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-11-19",
+      "diasHabiles": 12,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina3",
+      "categoria": "SIRE",
+      "servicio": "Petición"
     },
     {
       "caso": "510703",
@@ -55189,9 +58874,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510696",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "Multas y sanciones",
@@ -55249,9 +58934,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510687",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Salvoconducto",
@@ -55549,11 +59234,11 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510648",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina4",
+      "diasHabiles": 0,
+      "grupo": "Regional Antioquia",
+      "responsable": "enlaceservicio.antioquia",
       "categoria": "SIRE",
       "servicio": "Derecho de petición de Interés general"
     },
@@ -55859,9 +59544,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510608",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
@@ -55919,9 +59604,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510601",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "CMM",
@@ -56159,9 +59844,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510568",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina6",
       "categoria": "Cédula de extranjería",
@@ -56169,9 +59854,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510566",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "SIRE",
@@ -56319,9 +60004,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510543",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-19",
-      "diasHabiles": 12,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería",
@@ -56459,9 +60144,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510526",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería",
@@ -56479,9 +60164,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "510524",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE",
@@ -56639,9 +60324,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509514",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Citas",
@@ -56809,9 +60494,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509494",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Trámite y Servicios",
@@ -57049,9 +60734,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509466",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "CMM",
@@ -57069,7 +60754,7 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509463",
-      "estado": "Con ampliación de términos",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
       "diasHabiles": 0,
       "grupo": "Regional Atlántico",
@@ -57139,9 +60824,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509453",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Salidas/ingreso al  pais",
@@ -57189,9 +60874,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509447",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Salidas/ingreso al  pais",
@@ -57229,9 +60914,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509442",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Salidas/ingreso al  pais",
@@ -57249,9 +60934,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509440",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "PPT",
@@ -57259,9 +60944,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509439",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "PPT",
@@ -57539,9 +61224,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509408",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "SIRE",
@@ -57779,9 +61464,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509377",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería",
@@ -58249,9 +61934,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509317",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "Multas y sanciones",
@@ -58289,9 +61974,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509313",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Prórroga de permanencia",
@@ -58389,9 +62074,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509303",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "PPT",
@@ -58439,9 +62124,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509298",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "CMM",
@@ -58479,9 +62164,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509293",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería",
@@ -58909,9 +62594,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509241",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "Base de datos",
@@ -58919,9 +62604,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509239",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Citas",
@@ -58929,9 +62614,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509238",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina4",
       "categoria": "SIRE",
@@ -59029,9 +62714,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509225",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Citas",
@@ -59419,9 +63104,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509177",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
@@ -59609,9 +63294,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509154",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería",
@@ -59769,9 +63454,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509134",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "Cédula de extranjería",
@@ -59999,9 +63684,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509108",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "CMM",
@@ -60019,9 +63704,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509105",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-18",
-      "diasHabiles": 13,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "CMM",
@@ -60139,11 +63824,11 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509090",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina5",
+      "responsable": "enlaceservicio.andina9",
       "categoria": "Cédula de extranjería",
       "servicio": "Petición"
     },
@@ -60309,9 +63994,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "509073",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "CMM",
@@ -60409,9 +64094,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "508072",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Trámite y Servicios",
@@ -60469,9 +64154,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "508065",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Trámite y Servicios",
@@ -60479,9 +64164,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "508064",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
@@ -60508,6 +64193,16 @@ window.PQRSDF_DATA = {
       "servicio": "Derecho de petición de consulta"
     },
     {
+      "caso": "508060",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-11-17",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina13",
+      "categoria": "Citas",
+      "servicio": "Reclamo"
+    },
+    {
       "caso": "508061",
       "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
@@ -60516,16 +64211,6 @@ window.PQRSDF_DATA = {
       "responsable": "enlaceservicio.scontrolmigratorio2",
       "categoria": "Menores de edad",
       "servicio": "Petición"
-    },
-    {
-      "caso": "508060",
-      "estado": "Asignación a enlance competente",
-      "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Citas",
-      "servicio": "Reclamo"
     },
     {
       "caso": "508058",
@@ -60549,9 +64234,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "508056",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Trámite y Servicios",
@@ -60559,9 +64244,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "508055",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Trámite y Servicios",
@@ -60809,9 +64494,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "508027",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Cédula de extranjería",
@@ -60819,9 +64504,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "508025",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería",
@@ -61099,9 +64784,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507990",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería",
@@ -61299,9 +64984,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507964",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "CMM",
@@ -61449,9 +65134,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507944",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Prórroga de permanencia",
@@ -61488,16 +65173,6 @@ window.PQRSDF_DATA = {
       "servicio": "Derecho de petición de Interés particular"
     },
     {
-      "caso": "507938",
-      "estado": "Solucionada",
-      "fechaIngreso": "2026-11-17",
-      "diasHabiles": 0,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Agente Sonia Gerena",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Petición"
-    },
-    {
       "caso": "507939",
       "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
@@ -61505,6 +65180,16 @@ window.PQRSDF_DATA = {
       "grupo": "Primer Nivel Regional Eje Cafetero",
       "responsable": "Agente Sonia Gerena",
       "categoria": "Cédula de extranjería",
+      "servicio": "Petición"
+    },
+    {
+      "caso": "507938",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-11-17",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Sonia Gerena",
+      "categoria": "Trámite y Servicios",
       "servicio": "Petición"
     },
     {
@@ -61579,9 +65264,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507928",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "CMM",
@@ -61629,9 +65314,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507923",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Multas y sanciones",
@@ -61779,9 +65464,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507891",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Cédula de extranjería",
@@ -61839,9 +65524,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507882",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Prórroga de Permanencia",
@@ -62119,9 +65804,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507845",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Prórroga de Permanencia",
@@ -62448,16 +66133,6 @@ window.PQRSDF_DATA = {
       "servicio": "Anónimo/Petición"
     },
     {
-      "caso": "507807",
-      "estado": "Asignación a enlance competente",
-      "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina3",
-      "categoria": "PPT",
-      "servicio": "Petición"
-    },
-    {
       "caso": "507808",
       "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
@@ -62466,6 +66141,16 @@ window.PQRSDF_DATA = {
       "responsable": "Agente Daniel Ibañez",
       "categoria": "Trámite y Servicios",
       "servicio": "Anónimo/Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "507807",
+      "estado": "Asignación a enlance competente",
+      "fechaIngreso": "2026-11-17",
+      "diasHabiles": 14,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina3",
+      "categoria": "PPT",
+      "servicio": "Petición"
     },
     {
       "caso": "507806",
@@ -62769,9 +66454,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507768",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "ingreso /Salidas",
@@ -62819,9 +66504,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507761",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Trámite y Servicios",
@@ -62939,9 +66624,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507745",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Salvoconducto",
@@ -63349,9 +67034,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507691",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina13",
       "categoria": "Prórroga de permanencia",
@@ -63659,9 +67344,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "507655",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-17",
-      "diasHabiles": 14,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina5",
       "categoria": "Salidas/ingreso al  pais",
@@ -64149,9 +67834,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "506603",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-16",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Prórroga de permanencia",
@@ -64329,9 +68014,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "506583",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-16",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
@@ -64809,9 +68494,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "506534",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-16",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "CMM",
@@ -64899,9 +68584,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "505526",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-15",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "ingreso /Salidas",
@@ -64999,9 +68684,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "505516",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-15",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
@@ -65199,9 +68884,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "505494",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-15",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Nariño",
       "responsable": "enlaceservicio.narino",
       "categoria": "CMM",
@@ -65219,9 +68904,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "505492",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-15",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "CMM",
@@ -65249,9 +68934,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "505488",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-15",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Trámite y Servicios",
@@ -65269,9 +68954,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "504485",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-15",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Prórroga de permanencia",
@@ -65289,9 +68974,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "504483",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-14",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional El Dorado",
       "responsable": "enlaceservicio.eldorado",
       "categoria": "Multas y sanciones",
@@ -65319,9 +69004,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "503481",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-14",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Prórroga de permanencia",
@@ -65459,9 +69144,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "503459",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-14",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
@@ -65509,9 +69194,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "503454",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-14",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Trámite y Servicios",
@@ -65699,9 +69384,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "502431",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-14",
-      "diasHabiles": 15,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "PPT",
@@ -65799,9 +69484,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "502421",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Prórroga de permanencia",
@@ -65819,9 +69504,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "502419",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "PPT",
@@ -65959,9 +69644,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "501407",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
@@ -66089,9 +69774,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "501387",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
@@ -66539,9 +70224,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "501315",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Trámite y Servicios",
@@ -66759,11 +70444,11 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "501284",
-      "estado": "Asignación a enlance competente",
+      "estado": "Con ampliación de términos",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
-      "grupo": "Regional Oriente",
-      "responsable": "enlaceservicio.oriente",
+      "diasHabiles": 0,
+      "grupo": "Regional Occidente",
+      "responsable": "enlaceservicio.occidente",
       "categoria": "PPT",
       "servicio": "Petición"
     },
@@ -66999,9 +70684,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "501257",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Salvoconducto",
@@ -67159,9 +70844,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "501240",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Cédula de extranjería",
@@ -67359,9 +71044,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "501217",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Salidas/ingreso al  pais",
@@ -67469,9 +71154,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "501199",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Andina",
       "responsable": "enlaceservicio.andina8",
       "categoria": "Prórroga de permanencia",
@@ -68129,9 +71814,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "501110",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-13",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Oriente",
       "responsable": "enlaceservicio.oriente",
       "categoria": "Trámite y Servicios",
@@ -70809,9 +74494,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "497778",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-12",
-      "diasHabiles": 16,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Cédula de extranjería",
@@ -72239,9 +75924,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "496616",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-11",
-      "diasHabiles": 17,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "CMM",
@@ -72629,9 +76314,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "496570",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-11",
-      "diasHabiles": 17,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones",
@@ -73019,9 +76704,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "496526",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-11",
-      "diasHabiles": 17,
+      "diasHabiles": 0,
       "grupo": "Regional Antioquia",
       "responsable": "enlaceservicio.antioquia4",
       "categoria": "Multas y sanciones",
@@ -73978,16 +77663,6 @@ window.PQRSDF_DATA = {
       "servicio": "Petición"
     },
     {
-      "caso": "496400",
-      "estado": "Solucionada",
-      "fechaIngreso": "2026-11-11",
-      "diasHabiles": 0,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Agente Sonia Gerena",
-      "categoria": "PPT",
-      "servicio": "Petición"
-    },
-    {
       "caso": "496399",
       "estado": "Solucionada",
       "fechaIngreso": "2026-11-11",
@@ -73996,6 +77671,16 @@ window.PQRSDF_DATA = {
       "responsable": "enlaceservicio.occidente",
       "categoria": "Salidas/ingreso al  pais",
       "servicio": "Anónimo/Petición"
+    },
+    {
+      "caso": "496400",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-11-11",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Sonia Gerena",
+      "categoria": "PPT",
+      "servicio": "Petición"
     },
     {
       "caso": "496398",
@@ -74336,16 +78021,6 @@ window.PQRSDF_DATA = {
       "responsable": "enlaceservicio.oriente",
       "categoria": "PPT",
       "servicio": "Derecho de petición de Interés general"
-    },
-    {
-      "caso": "496352",
-      "estado": "Solucionada",
-      "fechaIngreso": "2026-11-11",
-      "diasHabiles": 0,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina6",
-      "categoria": "Prórroga de Permanencia",
-      "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "496351",
@@ -82149,9 +85824,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "492385",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-09",
-      "diasHabiles": 19,
+      "diasHabiles": 0,
       "grupo": "Regional Occidente",
       "responsable": "enlaceservicio.occidente",
       "categoria": "Multas y sanciones",
@@ -84879,9 +88554,9 @@ window.PQRSDF_DATA = {
     },
     {
       "caso": "487072",
-      "estado": "Asignación a enlance competente",
+      "estado": "Solucionada",
       "fechaIngreso": "2026-11-06",
-      "diasHabiles": 21,
+      "diasHabiles": 0,
       "grupo": "Regional Orinoquía",
       "responsable": "enlaceservicio.orinoquia",
       "categoria": "PPT",
@@ -86568,16 +90243,6 @@ window.PQRSDF_DATA = {
       "servicio": "Petición"
     },
     {
-      "caso": "486876",
-      "estado": "Solucionada",
-      "fechaIngreso": "2026-11-06",
-      "diasHabiles": 0,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina8",
-      "categoria": "Prórroga de Permanencia",
-      "servicio": "Derecho de petición de Interés general"
-    },
-    {
       "caso": "486875",
       "estado": "Solucionada",
       "fechaIngreso": "2026-11-06",
@@ -86586,6 +90251,16 @@ window.PQRSDF_DATA = {
       "responsable": "enlaceservicio.ejecafetero",
       "categoria": "Trámite y Servicios",
       "servicio": "Derecho de petición de Interés particular"
+    },
+    {
+      "caso": "486876",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-11-06",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina8",
+      "categoria": "Prórroga de Permanencia",
+      "servicio": "Derecho de petición de Interés general"
     },
     {
       "caso": "486874",
@@ -97048,16 +100723,6 @@ window.PQRSDF_DATA = {
       "servicio": "Petición"
     },
     {
-      "caso": "479596",
-      "estado": "Solucionada",
-      "fechaIngreso": "2026-11-03",
-      "diasHabiles": 0,
-      "grupo": "Regional Andina",
-      "responsable": "enlaceservicio.andina13",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Derecho de petición de Interés particular"
-    },
-    {
       "caso": "479595",
       "estado": "Incompleta",
       "fechaIngreso": "2026-11-03",
@@ -97066,6 +100731,16 @@ window.PQRSDF_DATA = {
       "responsable": "Agente Leidy Salazar",
       "categoria": "PEP-Tutor",
       "servicio": "Anónimo/Reclamo"
+    },
+    {
+      "caso": "479596",
+      "estado": "Solucionada",
+      "fechaIngreso": "2026-11-03",
+      "diasHabiles": 0,
+      "grupo": "Regional Andina",
+      "responsable": "enlaceservicio.andina13",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de Interés particular"
     },
     {
       "caso": "479593",
@@ -98198,16 +101873,6 @@ window.PQRSDF_DATA = {
       "servicio": "Petición"
     },
     {
-      "caso": "479448",
-      "estado": "Incompleta",
-      "fechaIngreso": "2026-11-03",
-      "diasHabiles": 0,
-      "grupo": "Primer Nivel Regional Eje Cafetero",
-      "responsable": "Agente Sonia Gerena",
-      "categoria": "Trámite y Servicios",
-      "servicio": "Derecho de petición de consulta"
-    },
-    {
       "caso": "479447",
       "estado": "Solucionada",
       "fechaIngreso": "2026-11-03",
@@ -98216,6 +101881,16 @@ window.PQRSDF_DATA = {
       "responsable": "enlaceservicio.andina4",
       "categoria": "Irregularidades Migratorias y Denuncias sobre Extranjeros",
       "servicio": "Denuncia"
+    },
+    {
+      "caso": "479448",
+      "estado": "Incompleta",
+      "fechaIngreso": "2026-11-03",
+      "diasHabiles": 0,
+      "grupo": "Primer Nivel Regional Eje Cafetero",
+      "responsable": "Agente Sonia Gerena",
+      "categoria": "Trámite y Servicios",
+      "servicio": "Derecho de petición de consulta"
     },
     {
       "caso": "479446",
